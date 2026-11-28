@@ -61,7 +61,7 @@ const html = `<!doctype html>
 <section class="notes" id="reperes"><div class="wrap notegrid"><h2>Repères de lecture</h2><div>
 <p>${context}</p><p>Cette organisation pédagogique s’appuie sur deux cadres de recherche. ${Object.entries(sources).map(([title,url]) => link(url,title)).join(' · ')}</p>
 <p>Les questions supposent une formation de niveau master en mathématiques, physique ou chimie. Les passerelles donnent accès aux rappels scientifiques utiles à chaque problème. ${firstVisit}</p></div></div></section></main>
-<footer class="wrap">Illustration anatomique de Pearson Scott Foresman, domaine public. ${link('https://commons.wikimedia.org/wiki/File:Brain_(PSF).jpg','Wikimedia Commons')}</footer>
+<footer class="wrap"><a href="https://github.com/smichea/brain-explorer">Code source</a> · <a href="./LICENSE.txt">Licence AGPL-3.0</a><br>Illustration anatomique de Pearson Scott Foresman, domaine public. ${link('https://commons.wikimedia.org/wiki/File:Brain_(PSF).jpg','Wikimedia Commons')}</footer>
 <dialog aria-labelledby="sheet-title"><button type="button" class="close" aria-label="Fermer la fiche">×</button><div id="sheet"></div></dialog>
 </body></html>`;
 
@@ -106,5 +106,6 @@ ${Object.entries(sources).map(([title,url]) => `- [${title}](${url})`).join('\n'
 
 await mkdir('dist', { recursive: true });
 await cp('assets', 'dist/assets', { recursive: true });
+await cp('LICENSE', 'dist/LICENSE.txt');
 await writeFile('dist/index.html', html);
 await writeFile('CARTE.md', markdown);
