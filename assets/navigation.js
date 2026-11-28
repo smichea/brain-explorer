@@ -21,6 +21,8 @@ function showLocation() {
   if (!dialog.open) {
     dialog.showModal();
   }
+  const molecule = article.querySelector('canvas[data-model]');
+  if (molecule) mountMolecule(molecule);
   dialog.scrollTop = 0;
   title.focus({ preventScroll: true });
 }

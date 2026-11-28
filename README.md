@@ -20,6 +20,12 @@ Les 26 séminaires et activités de niveau M2 sont répartis en trois parcours a
 
 The 26 advanced units form three paths covering neural circuits and engineering, measurement and modelling, and cognitive research design. The final project asks learners to compare two perceptual models on held-out participants, write a report and defend a follow-up experiment. [Master’s curriculum in English](https://smichea.github.io/brain-explorer/en.html#master)
 
+## Neurotransmetteurs / Neurotransmitters
+
+Les 19 fiches moléculaires présentent le rôle du messager, son cycle, ses récepteurs et ses interactions, avec un modèle 3D manipulable hors connexion. Quinze leçons associées abordent la physiologie synaptique, les récepteurs et les molécules qui modulent la transmission. Les liens vers la physiologie, les exercices et le parcours « De la synapse au récepteur » utilisent le même système de progression que le reste de l’atlas. [Explorer en français](https://smichea.github.io/brain-explorer/?lang=fr#neurotransmetteurs) · [English lessons](https://smichea.github.io/brain-explorer/en.html#neurotransmetteurs)
+
+Les modèles montrent les atomes lourds d’une forme moléculaire de référence. Douze géométries proviennent de PubChem3D, six sont des conformères calculés à partir du SMILES stéréochimique PubChem avec RDKit (ETKDGv3 et optimisation MMFF), et le NO est représenté par sa géométrie diatomique. Les conformations en solution, l’état de protonation et la géométrie du ligand lié à un récepteur peuvent différer de la vue présentée. Chaque fiche donne le CID utilisé. Le script de préparation se trouve dans [scripts/prepare-molecules.py](scripts/prepare-molecules.py).
+
 ## Anatomie 3D / 3D anatomy
 
 [Explorer le modèle](https://smichea.github.io/brain-explorer/?lang=fr#cerveau-3d) · [Explore in English](https://smichea.github.io/brain-explorer/en.html#cerveau-3d)

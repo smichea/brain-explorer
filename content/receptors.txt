@@ -1,0 +1,119 @@
+canaux action m2-membrane
+Récepteurs ionotropes et potentiel d’inversion // Ionotropic receptors and reversal potential
+La liaison du transmetteur change la probabilité d’ouverture du pore. Le courant moyen suit I = NγPₒ(V−E). Le nombre de canaux N, la conductance unitaire γ et la force électromotrice V−E ont des signatures expérimentales différentes. AMPA, GlyR et GABA-A illustrent des sélectivités ioniques distinctes. // Transmitter binding changes pore opening probability. Mean current follows I = NγPₒ(V−E). Channel count N, single-channel conductance γ and driving force V−E have distinct experimental signatures. AMPA, GlyR and GABA-A illustrate different ion selectivities.
+Une réponse peut s’annuler au potentiel d’inversion malgré des canaux ouverts. // A response can vanish at reversal despite open channels.
+Un courant nul prouve que tous les canaux sont fermés. // Zero current proves that all channels are closed.
+À −40 mV du potentiel d’inversion, 50 canaux de 20 pS ont Pₒ = 0,5. Calculez le courant signé en pA. // At 40 mV below reversal, 50 channels of 20 pS have Pₒ = 0.5. Compute signed current in pA.
+-20 | 50 × 0.020 × 0.5 × (−40) = −20 pA.
+
+proteines-g rythmes m2-synapse
+Récepteurs métabotropes et rétrocontrôle présynaptique // Metabotropic receptors and presynaptic feedback
+Un ligand stabilise un état du récepteur qui favorise l’échange GDP/GTP de la protéine G. Les sous-unités modulent ensuite des enzymes et des canaux. À certaines terminaisons, Gβγ réduit l’entrée de Ca²⁺, abaissant la probabilité de fusion. La réponse peut persister après dissociation du ligand. // A ligand stabilises a receptor state that promotes GDP/GTP exchange on a G protein. Subunits then modulate enzymes and channels. At some terminals Gβγ reduces Ca²⁺ entry, lowering fusion probability. The response can outlast ligand dissociation.
+Une même quantité libérée peut entraîner des réponses différentes selon le couplage de la cellule cible. // Identical release can elicit different responses depending on target-cell coupling.
+Tous les récepteurs couplés aux protéines G augmentent l’AMPc. // All G-protein-coupled receptors increase cAMP.
+Dans un modèle local, la libération varie comme la quatrième puissance du calcium entrant. Si l’entrée est divisée par deux, par quel facteur la libération est-elle divisée ? // In a local model release scales with the fourth power of calcium entry. If entry halves, by what factor is release divided?
+16 | (1/2)⁴ = 1/16.
+
+cyclase rythmes m2-plasticity
+Guanylate cyclase soluble et signal GMPc // Soluble guanylyl cyclase and cGMP signalling
+Le NO traverse la membrane et se lie à l’hème de la guanylate cyclase soluble. Cette enzyme transforme le GTP en GMPc. Pour une production J et une dégradation de premier ordre k, la dynamique suit dC/dt = J−kC. Une variation du GMPc peut ainsi provenir de deux étapes différentes. // NO crosses the membrane and binds haem in soluble guanylyl cyclase. The enzyme converts GTP into cGMP. For production J and first-order degradation k, dynamics follow dC/dt = J−kC. A change in cGMP can therefore originate at two different steps.
+Mesurer la décroissance après arrêt de production aide à identifier k. // Measuring decay after production stops helps identify k.
+Toute hausse du GMPc implique davantage de NO libéré. // Every rise in cGMP implies more NO release.
+Pour J = 6 unités/s et k = 0,5 s⁻¹, calculez le niveau stationnaire. // For J = 6 units/s and k = 0.5 s⁻¹ calculate the steady level.
+12 | C = J/k = 12.
+
+coactivation memoire m2-plasticity
+Glycine, D-sérine et coactivation du NMDA // Glycine, D-serine and NMDA coactivation
+Sur un NMDA conventionnel, le glutamate se lie à GluN2 et le coagoniste à GluN1. Glycine et D-sérine peuvent occuper ce dernier site. Au potentiel de repos, Mg²⁺ peut encore obstruer le pore. La réponse renseigne simultanément sur la chimie de la fente et sur la tension membranaire. // On a conventional NMDA receptor glutamate binds GluN2 and the coagonist binds GluN1. Either glycine or D-serine can occupy the latter site. At resting voltage Mg²⁺ can still occlude the pore. The response reflects both cleft chemistry and membrane voltage.
+Faire varier le potentiel à disponibilité de ligands constante permet d’étudier le blocage dépendant du voltage. // Varying voltage at fixed ligand availability probes voltage-dependent block.
+Saturer le site de GluN1 supprime à lui seul le blocage par Mg²⁺. // Saturating GluN1 alone abolishes Mg²⁺ block.
+Dans un modèle simplifié 60 % des canaux portent les ligands requis. À une tension donnée 25 % de ces canaux conduisent. Quel pourcentage de tous les canaux conduit ? // In a simplified model 60% of channels carry the required ligands. At a given voltage 25% of these conduct. What percentage of all channels conducts?
+15 | 100 × 0.60 × 0.25 = 15 %.
+
+allosterie controle m2-conductance
+Diazépam et baclofène aux synapses GABAergiques // Diazepam and baclofen at GABAergic synapses
+Le diazépam se lie à un site distinct de celui du GABA sur certains récepteurs GABA-A et renforce leur réponse au GABA. Le baclofène active directement GABA-B. Une réponse rapide au chlorure et une modulation plus lente de canaux via Gi/o permettent de distinguer expérimentalement ces mécanismes. // Diazepam binds a site distinct from the GABA site on certain GABA-A receptors and enhances their response to GABA. Baclofen directly activates GABA-B. A fast chloride response and slower Gi/o-mediated channel modulation can distinguish these mechanisms experimentally.
+La composition en sous-unités de GABA-A conditionne la sensibilité au modulateur. // GABA-A subunit composition affects modulator sensitivity.
+Le baclofène et le diazépam occupent le même site sur GABA-A. // Baclofen and diazepam occupy the same site on GABA-A.
+À tension fixée, un courant évoqué par le GABA passe de 40 à 60 pA en valeur absolue. Quel est le gain en pourcentage de la réponse initiale ? // At fixed voltage a GABA-evoked current rises from 40 to 60 pA in magnitude. What is the percentage increase over baseline?
+50 | 100 × (60−40)/40 = 50 %.
+
+agonistes decision m2-synapse
+Agonistes, antagonistes et activité constitutive // Agonists, antagonists and constitutive activity
+La nicotine active des récepteurs nicotiniques et le pramipexole certains récepteurs dopaminergiques. Un agoniste partiel comme le THC sur CB₁ peut donner une réponse sous-maximale même à forte occupation dans un système donné. Le propranolol, la caféine et la naloxone s’opposent respectivement à des signaux β-adrénergiques, adénosinergiques et opioïdes. Un agoniste inverse tel que le pitolisant sur H₃ peut diminuer l’activité constitutive mesurable en absence de transmetteur. // Nicotine activates nicotinic receptors and pramipexole activates certain dopamine receptors. A partial agonist such as THC at CB₁ can give a submaximal response even at high occupancy in a given system. Propranolol, caffeine and naloxone oppose β-adrenergic, adenosine and opioid signals respectively. An inverse agonist such as pitolisant at H₃ can reduce measurable constitutive activity without transmitter present.
+Affinité et efficacité sont deux propriétés distinctes. // Affinity and efficacy are distinct properties.
+Deux ligands de même affinité donnent nécessairement le même effet maximal. // Two ligands with the same affinity necessarily produce identical maximal effects.
+Dans un modèle linéaire sans réserve, un agoniste partiel occupe 80 % des récepteurs avec une efficacité relative de 0,5. Quel pourcentage du maximum de l’agoniste plein obtient-on ? // In a linear model without receptor reserve, a partial agonist occupies 80% of receptors with relative efficacy 0.5. What percentage of the full agonist maximum results?
+40 | 100 × 0.8 × 0.5 = 40 %.
+
+clairance attention m2-synapse
+Fluoxétine, atomoxétine et donépézil : prolonger un signal // Fluoxetine, atomoxetine and donepezil: prolonging a signal
+La fluoxétine inhibe SERT et l’atomoxétine inhibe NET, ce qui réduit la recapture de leurs substrats. Le donépézil inhibe l’acétylcholinestérase dans une autre voie de terminaison. Un ralentissement de la décroissance après une impulsion aide à distinguer un effet sur la clairance d’un changement de la quantité initialement libérée. Pour un messager lipidique, l’hydrolyse par FAAH ou MAGL peut jouer ce rôle. // Fluoxetine inhibits SERT and atomoxetine inhibits NET, reducing uptake of their substrates. Donepezil inhibits acetylcholinesterase in a different termination pathway. Slower decay after a pulse helps distinguish a clearance effect from a change in the initial amount released. For lipid messengers hydrolysis by FAAH or MAGL can play this role.
+Une molécule peut prolonger la réponse endogène en agissant sur une enzyme ou un transporteur. // A molecule can prolong the endogenous response by acting on an enzyme or transporter.
+Tout inhibiteur de recapture est un agoniste du récepteur postsynaptique. // Every reuptake inhibitor is a postsynaptic receptor agonist.
+Après une impulsion, C(t) = C₀ exp(−kt). À C₀ identique, si k est divisé par trois, par quel facteur l’aire sous la courbe augmente-t-elle ? // After a pulse C(t) = C₀ exp(−kt). With C₀ fixed, if k falls threefold, by what factor does the area under the curve increase?
+3 | ∫C dt = C₀/k ⇒ A₂/A₁ = 3.
+
+dopa decision m2-synapse dopamine agonistes
+L-DOPA et pramipexole : précurseur ou agoniste ? // L-DOPA and pramipexole: precursor or agonist?
+La décarboxylation de la L-DOPA fournit de la dopamine, qui peut rejoindre le stock vésiculaire. Le pramipexole agit directement sur des récepteurs D2-like. Une cellule exprimant le récepteur mais dépourvue de l’enzyme de conversion permet de distinguer les deux étapes en suivant une réponse dépendante de Gi/o. // Decarboxylation of L-DOPA supplies dopamine that can enter the vesicular pool. Pramipexole acts directly on D2-like receptors. A cell expressing the receptor but lacking the conversion enzyme separates these steps when monitoring a Gi/o-dependent response.
+La réponse au précurseur dépend de la présence d’une voie de conversion fonctionnelle. // A response to the precursor depends on a functional conversion pathway.
+La L-DOPA et le pramipexole doivent tous deux être convertis en dopamine. // L-DOPA and pramipexole must both be converted into dopamine.
+Une cellule modèle convertit 60 % de 50 unités de précurseur, puis stocke 80 % de la dopamine formée. Combien d’unités rejoignent les vésicules ? // A model cell converts 60% of 50 precursor units and stores 80% of the resulting dopamine. How many units enter vesicles?
+24 | 50 × 0.6 × 0.8 = 24.
+
+cafeine rythmes m2-synapse adenosine agonistes
+Caféine et compétition aux récepteurs de l’adénosine // Caffeine and competition at adenosine receptors
+La caféine peut occuper A₁ et A₂A. Dans un modèle de compétition à l’équilibre, l’occupation par A vaut (A/Kₐ)/(1+A/Kₐ+B/Kᵦ). La quantité de transmetteur libéré et la fraction de récepteurs qu’il occupe deviennent deux grandeurs distinctes. // Caffeine can occupy A₁ and A₂A. In an equilibrium competition model occupancy by A is (A/Kₐ)/(1+A/Kₐ+B/Kᵦ). The amount of transmitter released and the fraction of receptors it occupies are distinct quantities.
+Ce modèle prédit un déplacement des occupations même à concentration d’adénosine constante. // This model predicts displaced occupancy even at constant adenosine concentration.
+La compétition exige une conversion chimique de l’adénosine en caféine. // Competition requires chemical conversion of adenosine into caffeine.
+Avec A/Kₐ = 2 et B/Kᵦ = 1, calculez le pourcentage occupé par A. // With A/Kₐ = 2 and B/Kᵦ = 1 calculate the percentage occupied by A.
+50 | 100 × 2/(1+2+1) = 50 %.
+
+acetyl-interaction attention m2-synapse acetylcholine canaux clairance
+Nicotine et donépézil : deux cibles cholinergiques // Nicotine and donepezil: two cholinergic targets
+Une cellule exprimant un récepteur nicotinique peut répondre directement à la nicotine. Le donépézil agit sur l’acétylcholinestérase et modifie le devenir de l’acétylcholine déjà présente. Dans une comparaison de traces, distinguez l’amplitude initiale, la décroissance et la charge totale. Une exposition prolongée à un agoniste peut aussi désensibiliser le récepteur. // A cell expressing a nicotinic receptor can respond directly to nicotine. Donepezil acts on acetylcholinesterase and changes the fate of acetylcholine already present. Compare initial amplitude, decay and total charge in recorded traces. Prolonged agonist exposure may also desensitise the receptor.
+L’effet de l’inhibition enzymatique dépend de la présence du substrat. // The effect of enzyme inhibition depends on substrate availability.
+Une disparition plus lente du courant démontre une augmentation du nombre de vésicules libérées. // Slower current decay demonstrates an increased number of released vesicles.
+Deux courants exponentiels ont la même amplitude initiale de 10 pA et des constantes de temps de 2 et 5 ms. Calculez la différence de charge en fC (second moins premier). // Two exponential currents have the same initial amplitude of 10 pA and time constants of 2 and 5 ms. Calculate the charge difference in fC (second minus first).
+30 | Q₂−Q₁ = 10 × (5−2) = 30 fC.
+
+thc apprentissage m2-plasticity anandamide deux-ag proteines-g
+THC et messagers endocannabinoïdes // THC and endocannabinoid messengers
+Le THC peut activer CB₁, une cible également sensible à l’anandamide et au 2-AG. Un signal rétrograde natif dépend du lieu et du moment où le neurone produit le lipide. L’activation de la même cible par un ligand exogène ne reproduit donc pas toute l’information temporelle. // THC can activate CB₁, a target also sensitive to anandamide and 2-AG. A native retrograde signal depends on where and when the neuron produces the lipid. Activation of the same target by an exogenous ligand therefore does not reproduce all its temporal information.
+Une mesure moyennée sur plusieurs synapses peut masquer la localisation d’un signal. // Averaging across synapses can obscure signal location.
+Une occupation moyenne identique impose une répartition identique entre synapses. // Equal mean occupancy implies identical distribution across synapses.
+Pendant une fenêtre, 20 % des terminaisons ont une occupation de 80 % et les autres de 0 %. Calculez l’occupation moyenne en pourcentage. // During a window 20% of terminals have 80% occupancy and the rest have zero. Calculate mean percentage occupancy.
+16 | 0.2 × 80 = 16 %.
+
+opioides affect m2-synapse enkephaline proteines-g
+Naloxone et signal des enképhalines // Naloxone and enkephalin signalling
+La naloxone peut occuper les récepteurs opioïdes et y diminuer la réponse aux agonistes. Dans un circuit où une enképhaline freine la libération, une levée de ce frein peut accroître la transmission synaptique. Le signe du changement de courant dans la cellule enregistrée dépend ensuite du type de synapse et de la tension de mesure. // Naloxone can occupy opioid receptors and diminish agonist responses. In a circuit where an enkephalin restrains release, relieving this restraint can increase synaptic transmission. The sign of the current change in the recorded cell then depends on synapse type and holding voltage.
+La variation du courant en aval peut avoir un signe différent de la variation d’activité du récepteur. // The downstream current change may have a different sign from the change in receptor activity.
+Bloquer un récepteur opioïde hydrolyse directement l’enképhaline dans la fente. // Blocking an opioid receptor directly hydrolyses cleft enkephalin.
+Un modèle donne 40 événements sans rétrocontrôle et 28 sous enképhaline. Quel pourcentage de la valeur initiale a été supprimé ? // A model yields 40 events without feedback and 28 under enkephalin. What percentage of the initial count was suppressed?
+30 | 100 × (40−28)/40 = 30 %.
+
+pde rythmes m2-plasticity no cyclase
+Sildénafil et dégradation du GMPc // Sildenafil and cGMP breakdown
+La phosphodiestérase PDE5 hydrolyse le GMPc. Dans une cellule exprimant PDE5, son inhibition par le sildénafil peut prolonger un signal en aval du NO. Pour séparer la production du GMPc de son élimination, comparez les cinétiques après arrêt de l’activité cyclase. // PDE5 hydrolyses cGMP. In a cell expressing PDE5, sildenafil inhibition can prolong signalling downstream of NO. To separate cGMP production from elimination, compare time courses after cyclase activity stops.
+L’interaction se situe au niveau du second messager et dépend de l’expression de la phosphodiestérase. // The interaction occurs at the second messenger and depends on phosphodiesterase expression.
+Le sildénafil doit se substituer au NO sur l’hème pour prolonger le signal. // Sildenafil must replace NO at haem to prolong signalling.
+PDE5 et les autres voies contribuent respectivement 0,3 et 0,2 s⁻¹ à une clairance linéaire. Si la contribution de PDE5 devient nulle, quelle est la constante de temps en secondes ? // PDE5 and other pathways contribute 0.3 and 0.2 s⁻¹ to linear clearance. If the PDE5 contribution vanishes, what is the time constant in seconds?
+5 | τ = 1/0.2 = 5 s.
+
+excitation-secretion action m2-synapse m2-conductance glutamate gaba glycine acetylcholine dopamine noradrenaline adrenaline serotonine histamine atp enkephaline ocytocine vasopressine substance-p
+Du potentiel d’action à l’exocytose // From action potential to exocytosis
+À la terminaison, la dépolarisation ouvre des canaux calciques voltage-dépendants. L’élévation locale de Ca²⁺ active des capteurs tels que la synaptotagmine. Les protéines SNARE participent à la fusion des vésicules avec la membrane. Endocytose, acidification et remplissage renouvellent le stock de petites vésicules. Les peptides des vésicules à cœur dense sont élaborés dans la voie sécrétoire du soma. // At the terminal depolarisation opens voltage-gated calcium channels. The local rise in Ca²⁺ activates sensors such as synaptotagmin. SNARE proteins participate in vesicle fusion with the membrane. Endocytosis, acidification and refilling replenish the small vesicle pool. Dense-core vesicle peptides are made in the somatic secretory pathway.
+Un potentiel d’action peut parvenir à la terminaison sans déclencher de fusion à chaque site. // A spike can reach the terminal without triggering fusion at every site.
+La fusion vésiculaire se produit obligatoirement à chaque site dès l’arrivée du potentiel d’action. // Vesicle fusion necessarily occurs at every site as soon as the spike arrives.
+Quatre sites libèrent indépendamment avec une probabilité de 0,5 lors d’une impulsion. Quel est le pourcentage d’impulsions sans aucune libération ? // Four sites independently release with probability 0.5 on a pulse. What percentage of pulses yield no release?
+6.25 | 100 × (1−0.5)⁴ = 6.25 %.
+
+retrograde apprentissage m2-plasticity deux-ag anandamide no cyclase
+Signaux locaux et rétrogrades // Local and retrograde signalling
+À certaines synapses, l’activité postsynaptique déclenche la production de 2-AG. Des récepteurs CB₁ présynaptiques réduisent ensuite la libération. Le NO offre un autre exemple de production locale avec diffusion, dont la direction dépend de la position des cellules sources et cibles. Le sens de transmission se déduit de la localisation de la synthèse et du récepteur. // At some synapses postsynaptic activity triggers 2-AG production. Presynaptic CB₁ receptors then reduce release. NO provides another example of local production and diffusion, whose direction depends on the locations of source and target cells. The direction of signalling follows the locations of synthesis and receptors.
+Deux synapses proches peuvent partager un signal diffusible selon sa portée et leurs récepteurs. // Nearby synapses can share a diffusible signal depending on its range and their receptors.
+La distance seule suffit à prédire une réponse même si la cible est dépourvue de récepteur. // Distance alone predicts a response even if the target lacks a receptor.
+Pour une diffusion à une dimension sans dégradation, la distance quadratique moyenne vaut 2Dt. Avec D = 10 µm²/s, combien de secondes faut-il pour atteindre une distance efficace de 4 µm ? // In one-dimensional diffusion without degradation, mean squared displacement is 2Dt. With D = 10 µm²/s, how many seconds yield a root mean square distance of 4 µm?
+0.8 | t = 4²/(2 × 10) = 0.8 s.

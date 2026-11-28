@@ -56,7 +56,7 @@ test('a graded learning path resumes across language, reload and profile transfe
     buffer:Buffer.from(JSON.stringify({format:'brain-explorer-path',version:1,profile:{name:'Old',visits:[],reviews:[]}})) });
   await expect(page.locator('#study-summary')).toBeEmpty();
   await page.locator('#import').setInputFiles(backup);
-  await expect(page.locator('#study-summary')).toContainText('1/114');
+  await expect(page.locator('#study-summary')).toContainText('1/148');
   await expect(page.locator('#active-route a').last()).toHaveAttribute('href','#unit-cue-fusion');
 });
 
@@ -64,8 +64,8 @@ test('both catalogues cover every subdomain and every lesson link resolves', asy
   for (const path of ['/?lang=fr','/en.html']) {
     await page.goto(path);
     await expect(page.locator('.leaves a')).toHaveCount(84);
-    await expect(page.locator('#unit-library .unit-entry')).toHaveCount(114);
-    await expect(page.locator('#unit-library .route-entry')).toHaveCount(9);
+    await expect(page.locator('#unit-library .unit-entry')).toHaveCount(148);
+    await expect(page.locator('#unit-library .route-entry')).toHaveCount(10);
     const seminarLinks = await page.locator('#master a[href^="#unit-m2-"]').evaluateAll(nodes => nodes.map(node => node.hash).sort());
     const pathwayLinks = await page.locator('[id^="route-master-"] ol a').evaluateAll(nodes => nodes.map(node => node.hash).sort());
     expect(seminarLinks).toHaveLength(26);
@@ -73,5 +73,49 @@ test('both catalogues cover every subdomain and every lesson link resolves', asy
     const failures=await page.evaluate(()=>[...document.querySelectorAll('a[href^="#"]')]
       .map(a=>a.hash.slice(1)).filter(id=>!document.getElementById(id)));
     expect(failures).toEqual([]);
+  }
+});
+
+test('molecular lessons rotate and link back from receptor and physiology lessons in both languages', async ({page}) => {
+  test.setTimeout(90000);
+  for (const [path,cycle] of [['/?lang=fr','Cycle de vie'],['/en.html','Life cycle']]) {
+    await page.goto(path+'#neurotransmetteurs');
+    const ids = await page.locator('#neurotransmetteurs ul').first().locator('a').evaluateAll(nodes=>nodes.map(a=>a.hash));
+    expect(ids).toHaveLength(19);
+    for (const hash of ids) {
+      await page.evaluate(hash=>{location.hash=hash;},hash);
+      await expect(page.locator('dialog h2')).toHaveText(await page.locator(hash+' h2').textContent());
+      const canvas=page.locator('dialog canvas[data-model]');
+      await expect(page.locator('dialog h3').filter({hasText:cycle})).toBeVisible();
+      await expect(canvas).toBeVisible();
+      const pixels=()=>canvas.evaluate(el=>el.toDataURL());
+      const before=await pixels();
+      await canvas.press('ArrowRight');
+      expect(await pixels()).not.toBe(before);
+      const related = await page.locator('dialog [data-related] a').evaluateAll(nodes=>nodes.map(a=>a.hash));
+      expect(related.some(id=>id.startsWith('#unit-m2-'))).toBeTruthy();
+      expect(related.some(id=>['#unit-canaux','#unit-cyclase','#unit-proteines-g'].includes(id))).toBeTruthy();
+      for (const target of related) {
+        await expect(page.locator(target+' [data-related] a[href="'+hash+'"]')).toHaveCount(1);
+      }
+    }
+    await page.evaluate(()=>{location.hash='#unit-d-serine';});
+    await page.locator('dialog [data-related] a[href="#unit-coactivation"]').click();
+    await expect(page.locator('dialog h2')).toContainText('NMDA');
+    await page.locator('dialog [data-related] a[href="#unit-glutamate"]').click();
+    await expect(page.locator('dialog h2')).toHaveText('L-glutamate');
+    const molecule = page.locator('dialog canvas');
+    await molecule.scrollIntoViewIfNeeded();
+    const {x,y,width,height} = await molecule.boundingBox();
+    const before = await molecule.evaluate(el=>el.toDataURL());
+    await page.mouse.move(x+width/2,y+height/2);
+    await page.mouse.down();
+    await page.mouse.move(x+width/2+25,y+height/2+20);
+    await page.mouse.up();
+    expect(await molecule.evaluate(el=>el.toDataURL())).not.toBe(before);
+    const activity = page.locator('dialog [data-exercise="activity"]');
+    await activity.locator('input').fill('-120');
+    await activity.locator('button').click();
+    await expect(activity.locator('output')).toHaveText('Correct.');
   }
 });

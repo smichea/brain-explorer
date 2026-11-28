@@ -158,3 +158,8 @@ summary { cursor: pointer; }
 .ink-stimulus:not(:empty) { display: block; background: white; text-align: center; padding: .7rem; font-size: 1.6rem; }
 .rotation-views { display: flex; }
 .rotation-views canvas { width: 50%; height: auto; }
+
+.molecule { margin: 1rem 0; }
+.molecule canvas { width: 100%; height: auto; display: block; background: #eef2ee; border-radius: .5rem; touch-action: none; cursor: grab; }
+.molecule canvas:active { cursor: grabbing; }
+.molecule figcaption { margin-top: .4rem; font-size: .9rem; }

@@ -1,0 +1,189 @@
+glutamate apprentissage m2-plasticity canaux coactivation glycine d-serine consolidation
+L-glutamate // L-glutamate
+Dans l’hippocampe, la transmission glutamatergique porte des signaux excitateurs. La coïncidence entre libération et dépolarisation peut ouvrir les récepteurs NMDA et contribuer à la plasticité. // In the hippocampus glutamatergic synapses convey excitatory signals. Coincident release and depolarisation can open NMDA receptors and contribute to plasticity.
+La glutaminase neuronale transforme la glutamine en glutamate. VGLUT charge les vésicules. Après exocytose, les transporteurs EAAT captent le glutamate, notamment dans les astrocytes qui reforment la glutamine. // Neuronal glutaminase converts glutamine to glutamate. VGLUT loads vesicles. After exocytosis EAAT transporters take up glutamate, particularly in astrocytes that regenerate glutamine.
+AMPA et NMDA sont des canaux cationiques. Les récepteurs mGlu passent par des protéines G. La D-sérine peut occuper le site coagoniste du NMDA. // AMPA and NMDA receptors are cation channels. mGlu receptors signal through G proteins. D-serine can occupy the NMDA coagonist site.
+L’occupation du site du glutamate peut coexister avec un canal NMDA bloqué par Mg²⁺. // The glutamate site may be occupied while Mg²⁺ blocks the NMDA channel.
+Un flux de glutamate dans la fente suffit à déterminer le courant NMDA. // Glutamate release alone determines the NMDA current.
+Un courant AMPA a une conductance de 2 nS et un potentiel d’inversion de 0 mV. À −60 mV, calculez le courant signé en pA. // An AMPA conductance is 2 nS with reversal at 0 mV. At −60 mV calculate the signed current in pA.
+-120 | I = g(V−E) = 2 × (−60) = −120 pA.
+
+gaba controle m2-membrane canaux allosterie proteines-g
+GABA // GABA
+Des interneurones limitent la fenêtre temporelle dans laquelle des entrées excitatrices peuvent déclencher un potentiel d’action. L’effet dépend du gradient de chlorure et de la conductance membranaire. // Interneurons constrain the time window in which excitatory inputs can trigger a spike. The effect depends on the chloride gradient and membrane conductance.
+La glutamate décarboxylase forme le GABA. VGAT le charge dans les vésicules. Après libération, des transporteurs GAT le récupèrent dans les neurones et la glie. La GABA transaminase participe à son catabolisme. // Glutamate decarboxylase makes GABA. VGAT loads it into vesicles. After release GAT transporters recover it into neurons and glia. GABA transaminase contributes to catabolism.
+GABA-A ouvre un canal anionique. Le diazépam module certains sous-types de façon allostérique. GABA-B agit par Gi/o et peut réduire la libération présynaptique. Le baclofène est un agoniste GABA-B. // GABA-A opens an anion channel. Diazepam allosterically modulates certain subtypes. GABA-B signals via Gi/o and can reduce presynaptic release. Baclofen is a GABA-B agonist.
+Augmenter la conductance peut atténuer un potentiel excitateur même au voisinage du potentiel d’inversion du GABA. // Increasing conductance can attenuate an excitatory potential even near the GABA reversal potential.
+L’efficacité du GABA dépend exclusivement du nombre de molécules libérées. // GABA efficacy depends exclusively on the number of molecules released.
+La conductance membranaire totale passe de 10 à 20 nS à capacité constante de 100 pF. Calculez la nouvelle constante de temps en ms. // Total membrane conductance rises from 10 to 20 nS at fixed capacitance of 100 pF. Calculate the new time constant in ms.
+5 | τ = C/g = 100/20 = 5 ms.
+
+glycine action m2-membrane canaux coactivation
+Glycine // Glycine
+Dans la moelle et le tronc cérébral, la glycine contribue au réglage temporel de circuits moteurs et sensoriels. Dans d’autres synapses, elle facilite la transmission glutamatergique. // In the spinal cord and brainstem glycine contributes to the timing of motor and sensory circuits. At other synapses it facilitates glutamatergic transmission.
+La sérine peut fournir la glycine. GlyT2 approvisionne des terminaisons inhibitrices et VGAT remplit les vésicules. Après libération, GlyT1 et GlyT2 participent à la recapture. // Serine can supply glycine. GlyT2 supplies inhibitory terminals and VGAT fills vesicles. After release GlyT1 and GlyT2 contribute to uptake.
+GlyR est un canal anionique. Au récepteur NMDA, la glycine joue un autre rôle en occupant un site également accessible à la D-sérine. // GlyR is an anion channel. At NMDA receptors glycine plays a different role by occupying a site also accessible to D-serine.
+Le récepteur exprimé détermine quelle action de la glycine est possible. // The receptor expressed determines which action of glycine is possible.
+Le site de la glycine sur NMDA est un canal chlorure indépendant. // The glycine site on NMDA is an independent chloride channel.
+À −50 mV, une conductance GlyR de 3 nS a un potentiel d’inversion de −70 mV. Calculez le courant signé en pA. // At −50 mV a 3 nS GlyR conductance reverses at −70 mV. Calculate the signed current in pA.
+60 | I = 3 × (−50 + 70) = 60 pA.
+
+acetylcholine attention m2-synapse canaux agonistes orienting
+Acétylcholine // Acetylcholine
+Les projections du cerveau antérieur basal modulent l’attention corticale. À la jonction neuromusculaire, le même messager déclenche une réponse rapide de la fibre musculaire. // Basal forebrain projections modulate cortical attention. At the neuromuscular junction the same messenger triggers a rapid muscle fibre response.
+La choline acétyltransférase associe choline et acétyl-CoA. VAChT charge les vésicules. Après exocytose, l’acétylcholinestérase hydrolyse le transmetteur. La terminaison récupère la choline. // Choline acetyltransferase combines choline and acetyl-CoA. VAChT loads vesicles. After exocytosis acetylcholinesterase hydrolyses the transmitter. The terminal recovers choline.
+La nicotine active des récepteurs nicotiniques ionotropes. Les récepteurs muscariniques modulent l’activité via des protéines G. Le donépézil ralentit l’hydrolyse enzymatique de l’acétylcholine. // Nicotine activates ionotropic nicotinic receptors. Muscarinic receptors modulate activity through G proteins. Donepezil slows enzymatic acetylcholine hydrolysis.
+Un inhibiteur de l’hydrolyse peut prolonger un signal déjà libéré. // Inhibiting hydrolysis can prolong an already released signal.
+La choline recaptée est déjà de l’acétylcholine prête à être libérée. // Recovered choline is already acetylcholine ready for release.
+Après une impulsion, un modèle donne une demi-vie de 2 ms. Quel pourcentage du signal reste après 6 ms ? // After a pulse a model gives a 2 ms half-life. What percentage remains after 6 ms?
+12.5 | 100 × (1/2)³ = 12.5 %.
+
+dopamine apprentissage m2-synapse proteines-g agonistes reward-update
+Dopamine // Dopamine
+Dans certaines tâches, des neurones dopaminergiques du mésencéphale répondent à l’écart entre récompense obtenue et attendue. Les projections nigrostriées participent aussi à la sélection des actions. // In some tasks midbrain dopamine neurons respond to discrepancies between obtained and expected reward. Nigrostriatal projections also contribute to action selection.
+La tyrosine donne la L-DOPA puis la dopamine. VMAT2 assure le stockage vésiculaire. Après libération, DAT participe à la recapture, avec une contribution régionale de NET. MAO et COMT participent au métabolisme. // Tyrosine yields L-DOPA and then dopamine. VMAT2 provides vesicular storage. After release DAT contributes to uptake, with a regional contribution from NET. MAO and COMT contribute to metabolism.
+Les familles D1 et D2 modulent différemment l’AMPc. Le pramipexole active des récepteurs de la famille D2. La L-DOPA fournit un précurseur utilisable par la cellule. // D1-like and D2-like families differentially modulate cAMP. Pramipexole activates D2-like receptors. L-DOPA supplies a precursor the cell can use.
+Une réponse phasique liée à une erreur de prédiction dépend de ce que le sujet attendait. // A phasic prediction-error response depends on what the subject expected.
+Une forte concentration de dopamine code une même quantité de plaisir dans tout circuit. // A high dopamine concentration encodes the same amount of pleasure in every circuit.
+Dans un modèle à l’issue terminale, la récompense vaut 4 et la valeur prédite 1,5. Calculez l’erreur de prédiction. // In a terminal-outcome model reward is 4 and predicted value is 1.5. Compute the prediction error.
+2.5 | δ = r − V = 4 − 1.5 = 2.5.
+
+noradrenaline attention m2-synapse proteines-g clairance arousal
+Noradrénaline // Norepinephrine
+Les projections du locus coeruleus modulent l’éveil et la sensibilité des circuits à des événements pertinents. L’effet sur une cible dépend de ses récepteurs et de son état initial. // Locus coeruleus projections modulate arousal and circuit responsiveness to salient events. Effects on a target depend on its receptors and initial state.
+La dopamine β-hydroxylase transforme la dopamine en noradrénaline dans les vésicules. Après exocytose, NET assure une part importante de la recapture. MAO et COMT participent au métabolisme. // Dopamine β-hydroxylase converts dopamine to norepinephrine within vesicles. Following exocytosis NET mediates much of its reuptake. MAO and COMT contribute to metabolism.
+Les récepteurs α₁, α₂ et β recrutent des voies distinctes. Un autorécepteur α₂ peut freiner la libération. L’atomoxétine inhibe NET. // α₁, α₂ and β receptors recruit distinct pathways. An α₂ autoreceptor can restrain release. Atomoxetine inhibits NET.
+Une recapture ralentie peut modifier la durée du signal sans changer la quantité libérée par impulsion. // Slower uptake can change signal duration without changing release per pulse.
+NET est le canal ouvert par les récepteurs β. // NET is the channel opened by β receptors.
+Dans un modèle de clairance exponentielle, k passe de 4 à 2 s⁻¹. Calculez la nouvelle constante de temps en secondes. // In an exponential clearance model k falls from 4 to 2 s⁻¹. Calculate the new time constant in seconds.
+0.5 | τ = 1/k = 0.5 s.
+
+adrenaline rythmes m2-synapse proteines-g agonistes noradrenaline
+Adrénaline // Epinephrine
+Un petit nombre de neurones adrénergiques du bulbe participe à la régulation autonome. La médullosurrénale fournit aussi un signal hormonal circulant, d’origine et de portée différentes. // A small population of adrenergic neurons in the medulla contributes to autonomic regulation. The adrenal medulla also supplies a circulating hormonal signal with a different origin and reach.
+La PNMT méthyle la noradrénaline. Un transporteur vésiculaire de monoamines permet son stockage. Après exocytose, captation et métabolisme par MAO et COMT contribuent à la disparition locale. // PNMT methylates norepinephrine. A vesicular monoamine transporter enables storage. Following exocytosis, uptake and metabolism by MAO and COMT contribute to local clearance.
+L’adrénaline et la noradrénaline activent des récepteurs adrénergiques. Le propranolol antagonise des récepteurs β. Le blocage d’une famille laisse subsister d’autres voies. // Epinephrine and norepinephrine activate adrenergic receptors. Propranolol antagonises β receptors. Blocking one family leaves other pathways available.
+Une mesure sanguine renseigne surtout sur le compartiment circulant. // A blood measurement mainly reflects the circulating compartment.
+Une mesure sanguine donne directement la concentration dans chaque synapse du bulbe. // A blood measurement directly gives the concentration at each medullary synapse.
+Dans un modèle additif, la réponse totale vaut 15 unités, dont 6 par la voie β. Quelle réponse subsiste après suppression sélective de cette composante ? // In an additive model the total response is 15 units, including 6 through the β pathway. What remains when that component is removed?
+9 | 15 − 6 = 9.
+
+serotonine affect m2-synapse proteines-g clairance canaux
+Sérotonine (5-HT) // Serotonin (5-HT)
+Les projections des noyaux du raphé modulent de nombreux circuits, dont ceux du sommeil et de l’apprentissage affectif. L’identité de la cible change l’effet sur le réseau. // Raphe projections modulate many circuits, including those for sleep and affective learning. The identity of the target changes the network effect.
+La tryptophane hydroxylase puis une décarboxylase transforment le tryptophane en 5-HT. VMAT2 remplit les vésicules. Après libération, SERT recapture la 5-HT et la MAO-A contribue à sa dégradation. // Tryptophan hydroxylase followed by a decarboxylase converts tryptophan to 5-HT. VMAT2 fills vesicles. After release SERT recovers 5-HT and MAO-A contributes to degradation.
+La plupart des récepteurs 5-HT sont couplés aux protéines G. Le 5-HT₃ est un canal cationique. La fluoxétine inhibe SERT. // Most 5-HT receptors are G-protein coupled. The 5-HT₃ receptor is a cation channel. Fluoxetine inhibits SERT.
+L’inhibition de SERT agit directement sur un transporteur et son effet dépend de la libération de 5-HT. // SERT inhibition acts directly on a transporter and its effect depends on 5-HT release.
+Tous les récepteurs de la sérotonine ouvrent directement un canal cationique. // All serotonin receptors directly open a cation channel.
+Deux voies parallèles éliminent la 5-HT avec des constantes de 3 et 1 s⁻¹. Après suppression de la première, par quel facteur augmente la constante de temps ? // Two parallel routes clear 5-HT with rate constants of 3 and 1 s⁻¹. By what factor does the time constant increase after removal of the first?
+4 | τ₂/τ₁ = (3+1)/1 = 4.
+
+histamine rythmes m2-synapse proteines-g agonistes arousal
+Histamine // Histamine
+Les neurones histaminergiques du noyau tubéromamillaire projettent largement et participent au maintien de l’éveil. // Histaminergic neurons of the tuberomammillary nucleus project widely and contribute to maintaining wakefulness.
+L’histidine décarboxylase transforme l’histidine en histamine. VMAT2 assure le stockage avant exocytose. Dans le cerveau, l’histamine N-méthyltransférase participe à son inactivation après captation. // Histidine decarboxylase converts histidine to histamine. VMAT2 provides storage before exocytosis. In the brain histamine N-methyltransferase contributes to inactivation after uptake.
+H₁ et H₂ transmettent des signaux postsynaptiques. H₃ peut servir d’autorécepteur inhibiteur. Le pitolisant agit comme antagoniste ou agoniste inverse de H₃. // H₁ and H₂ transmit postsynaptic signals. H₃ can act as an inhibitory autoreceptor. Pitolisant acts as an H₃ antagonist or inverse agonist.
+Diminuer un rétrocontrôle inhibiteur peut augmenter la libération. // Reducing inhibitory feedback can increase release.
+Bloquer un autorécepteur inhibiteur impose une baisse de libération. // Blocking an inhibitory autoreceptor necessarily reduces release.
+Dans un modèle, le rétrocontrôle réduit de 25 % une libération de 80 unités. Combien d’unités sont libérées sous rétrocontrôle ? // In a model feedback reduces a release of 80 units by 25%. How many units are released under feedback?
+60 | 80 × 0.75 = 60.
+
+atp perception m2-synapse canaux clairance adenosine proteines-g
+ATP // ATP
+L’ATP extracellulaire peut être colibéré avec un autre transmetteur et exciter des afférences sensorielles. Sa dégradation crée un second signal purinergique. // Extracellular ATP can be released alongside another transmitter and excite sensory afferents. Its breakdown generates a second purinergic signal.
+Le métabolisme cellulaire régénère l’ATP. VNUT permet son stockage dans certaines vésicules. Après libération, des ectonucléotidases hydrolysent ATP et ADP en AMP, puis CD73 peut convertir l’AMP en adénosine. // Cellular metabolism regenerates ATP. VNUT enables storage in certain vesicles. After release ectonucleotidases hydrolyse ATP and ADP to AMP, then CD73 can convert AMP to adenosine.
+L’ATP ouvre les canaux P2X et active certains récepteurs P2Y. L’ADP active d’autres sous-types P2Y. L’adénosine issue de l’hydrolyse agit sur les récepteurs P1. // ATP opens P2X channels and activates certain P2Y receptors. ADP activates other P2Y subtypes. Adenosine produced by hydrolysis acts on P1 receptors.
+Une enzyme extracellulaire peut à la fois terminer un signal et contribuer à en produire un autre. // An extracellular enzyme can both terminate a signal and help produce another.
+L’ATP et l’adénosine ouvrent nécessairement les mêmes canaux. // ATP and adenosine necessarily open the same channels.
+Sur 100 molécules d’ATP, 80 atteignent le stade AMP. Si 75 % de cet AMP deviennent de l’adénosine, combien de molécules d’adénosine sont formées ? // Of 100 ATP molecules, 80 reach AMP. If 75% of this AMP becomes adenosine, how many adenosine molecules are formed?
+60 | 80 × 0.75 = 60.
+
+adenosine rythmes m2-synapse proteines-g agonistes arousal
+Adénosine // Adenosine
+L’adénosine extracellulaire participe à la pression de sommeil. Dans de nombreuses terminaisons, A₁ réduit la probabilité de libérer un transmetteur. // Extracellular adenosine contributes to sleep pressure. In many terminals A₁ lowers transmitter release probability.
+L’adénosine peut provenir de l’hydrolyse extracellulaire de l’AMP ou de flux à travers les transporteurs de nucléosides. Après captation, l’adénosine kinase la phosphoryle en AMP et une désaminase peut la convertir en inosine. // Adenosine can arise from extracellular AMP hydrolysis or flux through nucleoside transporters. After uptake adenosine kinase phosphorylates it to AMP and a deaminase can convert it to inosine.
+A₁ et A₂A sont couplés à des protéines G avec des effets différents sur l’AMPc. La caféine antagonise ces deux récepteurs. // A₁ and A₂A couple to G proteins with different effects on cAMP. Caffeine antagonises both receptors.
+Un antagoniste peut atténuer la réponse sans accélérer la dégradation de l’adénosine. // An antagonist can attenuate the response without accelerating adenosine breakdown.
+La caféine doit éliminer l’adénosine extracellulaire pour bloquer son action. // Caffeine must clear extracellular adenosine to block its action.
+Une terminaison possède 10 sites indépendants. A₁ fait passer la probabilité de libération par site de 0,4 à 0,2. Combien de quanta sont attendus par impulsion après activation ? // A terminal has 10 independent sites. A₁ lowers release probability per site from 0.4 to 0.2. How many quanta per pulse are expected after activation?
+2 | E[N] = 10 × 0.2 = 2.
+
+anandamide affect m2-plasticity proteines-g clairance deux-ag
+Anandamide // Anandamide
+Ce messager lipidique module l’excitabilité et la transmission dans des circuits impliqués dans l’affect et la nociception. Son effet dépend des cibles localement exprimées. // This lipid messenger modulates excitability and transmission in circuits involved in affect and nociception. Its effect depends on locally expressed targets.
+Plusieurs voies produisent l’anandamide à partir de précurseurs lipidiques membranaires, dont une voie impliquant NAPE-PLD. La mobilisation locale remplace le cycle vésiculaire classique. FAAH hydrolyse l’anandamide en acide arachidonique et éthanolamine. // Several pathways generate anandamide from membrane lipid precursors, including one involving NAPE-PLD. Local mobilisation replaces the classical vesicle cycle. FAAH hydrolyses anandamide to arachidonic acid and ethanolamine.
+L’anandamide est un agoniste partiel de CB₁ et peut aussi activer TRPV1. Le 2-AG partage la cible CB₁ mais suit une autre voie dominante de dégradation. // Anandamide is a partial CB₁ agonist and can also activate TRPV1. 2-AG shares the CB₁ target but follows a different main degradation pathway.
+Une même cible peut être activée par des lipides aux cinétiques différentes. // Lipids with different kinetics can activate a common target.
+Partager CB₁ implique une hydrolyse par la même enzyme principale. // Sharing CB₁ implies hydrolysis by the same principal enzyme.
+Dans un système linéaire, production constante et clairance donnent une concentration stationnaire de 3 unités. Quelle valeur prédit une division par deux de la clairance totale ? // In a linear system constant production and clearance give a steady concentration of 3 units. What follows if total clearance halves?
+6 | C = J/k ⇒ C′ = 2C = 6.
+
+deux-ag apprentissage m2-plasticity proteines-g agonistes
+2-arachidonoylglycérol (2-AG) // 2-arachidonoylglycerol (2-AG)
+Dans de nombreuses synapses, le 2-AG porte un signal rétrograde. Une cellule postsynaptique active peut ainsi diminuer transitoirement les entrées qu’elle reçoit. // In many synapses 2-AG carries a retrograde signal. An active postsynaptic cell can transiently reduce the input it receives.
+Une diacylglycérol lipase produit localement le 2-AG à partir du diacylglycérol. Le lipide rejoint des cibles voisines. La monoacylglycérol lipase contribue fortement à son hydrolyse. // A diacylglycerol lipase locally produces 2-AG from diacylglycerol. The lipid reaches nearby targets. Monoacylglycerol lipase contributes strongly to hydrolysis.
+Le 2-AG active CB₁ présynaptique, ce qui peut réduire l’entrée de calcium et la libération. Le THC est un agoniste partiel de CB₁ dont la distribution temporelle diffère du signal local. // 2-AG activates presynaptic CB₁, which can reduce calcium entry and release. THC is a partial CB₁ agonist with a time course different from the local signal.
+L’effet sur le réseau dépend notamment de la nature excitatrice ou inhibitrice de la terminaison modulée. // Network effects depend in part on whether the modulated terminal is excitatory or inhibitory.
+Une diminution de toute libération présynaptique réduit toujours l’activité du neurone cible. // Reducing any presynaptic release always reduces target neuron activity.
+Une entrée inhibitrice moyenne passe de 50 à 35 pA en valeur absolue. Quel pourcentage de l’entrée initiale a été supprimé ? // Mean inhibitory input falls from 50 to 35 pA in magnitude. What percentage of the initial input was suppressed?
+30 | 100 × (50 − 35)/50 = 30 %.
+
+no apprentissage m2-plasticity cyclase clairance pde
+Monoxyde d’azote (NO) // Nitric oxide (NO)
+Ce radical gazeux diffuse entre cellules voisines. Le couplage entre calcium, synthèse de NO et GMPc permet à une activation locale de modifier la signalisation alentour. // This gaseous radical diffuses between neighbouring cells. Coupling calcium, NO synthesis and cGMP allows local activation to alter nearby signalling.
+La NO synthase neuronale forme du NO à partir de L-arginine. Produit à la demande, il traverse les membranes. Diffusion et réactions chimiques, notamment avec des hémoprotéines, limitent sa portée. // Neuronal NO synthase forms NO from L-arginine. Produced on demand, it crosses membranes. Diffusion and chemical reactions, including reactions with haem proteins, limit its reach.
+Le NO se lie à l’hème de la guanylate cyclase soluble et augmente la production de GMPc à partir du GTP. Les phosphodiestérases limitent la durée de ce second signal. // NO binds haem in soluble guanylyl cyclase and increases cGMP production from GTP. Phosphodiesterases limit the duration of this second signal.
+Prolonger la présence de GMPc peut modifier la réponse après disparition du NO. // Prolonging cGMP availability can modify the response after NO has disappeared.
+La durée du GMPc donne directement la durée de vie du NO. // cGMP duration directly measures the lifetime of NO.
+Après arrêt de production de GMPc, une dégradation de premier ordre a k = 0,25 s⁻¹. Calculez le temps de décroissance à 1/e en secondes. // After cGMP production stops, first-order degradation has k = 0.25 s⁻¹. Calculate its decay time to 1/e in seconds.
+4 | τ = 1/0.25 = 4 s.
+
+enkephaline affect m2-synapse proteines-g agonistes
+Met-enképhaline // Met-enkephalin
+Ce pentapeptide opioïde module la transmission nociceptive, notamment dans la corne dorsale. Une réduction de la libération présynaptique peut diminuer le signal transmis à la cellule suivante. // This opioid pentapeptide modulates nociceptive transmission, including in the dorsal horn. Reduced presynaptic release can diminish the signal transmitted to the next cell.
+Le soma produit un précurseur protéique. Son clivage donne le peptide, transporté dans des vésicules à cœur dense puis libéré par exocytose. Des peptidases extracellulaires interrompent le signal. // The soma makes a protein precursor. Cleavage yields the peptide, carried in dense-core vesicles and released by exocytosis. Extracellular peptidases terminate the signal.
+La Met-enképhaline active notamment les récepteurs opioïdes δ et μ, couplés à Gi/o. La naloxone peut antagoniser les récepteurs opioïdes. // Met-enkephalin activates opioid receptors including δ and μ, coupled to Gi/o. Naloxone can antagonise opioid receptors.
+Une cellule doit renouveler son stock en produisant et en maturant le précurseur. // A cell must replenish its store by producing and processing the precursor.
+Un transporteur recharge majoritairement le peptide intact de la fente dans les vésicules locales. // A transporter mainly reloads intact cleft peptide into local vesicles.
+Une séquence Tyr–Gly–Gly–Phe–Met non cyclique est formée de cinq résidus. Combien de liaisons peptidiques relient ces résidus ? // A noncyclic Tyr–Gly–Gly–Phe–Met chain has five residues. How many peptide bonds connect them?
+4 | 5 − 1 = 4.
+
+d-serine memoire m2-plasticity canaux coactivation
+D-sérine // D-serine
+La D-sérine règle la disponibilité du site coagoniste des récepteurs NMDA dans plusieurs circuits du cerveau antérieur. Elle contribue ainsi aux conditions nécessaires à certaines formes de plasticité. // D-serine regulates availability of the NMDA coagonist site in several forebrain circuits. It thereby contributes to conditions required for certain forms of plasticity.
+La sérine racémase transforme la L-sérine en D-sérine. Sa disponibilité extracellulaire dépend entre autres des échanges par transporteurs d’acides aminés. Recapture et dégradation, notamment par la D-aminoacide oxydase selon la région, participent à sa régulation. // Serine racemase converts L-serine to D-serine. Extracellular availability depends in part on amino acid transporter exchange. Uptake and degradation, including by regional D-amino acid oxidase, contribute to its regulation.
+La D-sérine partage avec la glycine un site sur GluN1. Le glutamate occupe un site distinct sur GluN2 dans les récepteurs NMDA conventionnels. // D-serine shares a site on GluN1 with glycine. Glutamate occupies a distinct site on GluN2 in conventional NMDA receptors.
+La présence d’un coagoniste laisse subsister la dépendance à la dépolarisation liée au blocage par Mg²⁺. // Coagonist availability leaves intact the voltage dependence due to Mg²⁺ block.
+La D-sérine active seule la réponse maximale des récepteurs NMDA conventionnels au repos. // D-serine alone maximally activates conventional NMDA receptors at rest.
+Dans un modèle à deux sites indépendants, leurs probabilités d’occupation valent 0,8 et 0,5. Quel pourcentage de récepteurs portent les deux ligands ? // In an independent two-site model occupancy probabilities are 0.8 and 0.5. What percentage of receptors carry both ligands?
+40 | 100 × 0.8 × 0.5 = 40 %.
+
+ocytocine social m2-synapse proteines-g agonistes vasopressine
+Ocytocine // Oxytocin
+Ce peptide hypothalamique module le traitement de signaux sociaux dans certains circuits. L’interprétation d’un effet comportemental dépend de l’espèce, du contexte et du site de libération. Dans le sang, il participe aussi à l’éjection du lait. // This hypothalamic peptide modulates social cue processing in certain circuits. Behavioural interpretation depends on species, context and release site. In blood it also contributes to milk ejection.
+Le précurseur est maturé en nonapeptide amidé portant un pont disulfure. Des vésicules à cœur dense le transportent. Une libération centrale et une sécrétion neurohypophysaire sont possibles. Diffusion et peptidases limitent le signal. // Precursor processing yields an amidated nine-residue peptide with a disulfide bridge. Dense-core vesicles carry it. Both central release and posterior pituitary secretion occur. Diffusion and peptidases limit signalling.
+OXTR est un récepteur couplé aux protéines G. La vasopressine peut aussi interagir avec ce récepteur, avec une efficacité qui dépend du système étudié. // OXTR is a G-protein-coupled receptor. Vasopressin can also interact with it, with efficacy depending on the system studied.
+Une concentration périphérique et une libération dans un microcircuit décrivent deux compartiments distincts. // Peripheral concentration and release within a microcircuit describe distinct compartments.
+Une mesure plasmatique détermine à elle seule l’occupation d’OXTR dans chaque circuit social. // A plasma measurement alone determines OXTR occupancy in every social circuit.
+Dans un modèle à un site à l’équilibre, le ligand libre vaut trois fois Kd. Quel pourcentage des sites est occupé ? // In a one-site equilibrium model free ligand equals three times Kd. What percentage of sites is occupied?
+75 | 100 × 3/(1+3) = 75 %.
+
+vasopressine rythmes m2-synapse proteines-g agonistes circadian homeostasis
+Arginine-vasopressine // Arginine vasopressin
+La vasopressine intervient dans les signaux temporels du noyau suprachiasmatique. Sa sécrétion neurohypophysaire régule aussi la conservation rénale de l’eau. Ces fonctions mobilisent des cellules cibles différentes. // Vasopressin participates in timing signals in the suprachiasmatic nucleus. Its posterior pituitary secretion also regulates renal water conservation. These functions involve different target cells.
+Le précurseur hypothalamique fournit le peptide mature, la neurophysine II et la copeptine. Transport vésiculaire, libération locale ou neurohypophysaire puis clairance et protéolyse déterminent le signal accessible aux récepteurs. // The hypothalamic precursor yields mature peptide, neurophysin II and copeptin. Vesicular transport, local or posterior pituitary release, clearance and proteolysis determine the signal available to receptors.
+V₁A et V₁B mobilisent principalement Gq/11, V₂ principalement Gs. La desmopressine est un analogue agoniste de V₂. La réponse du rein illustre le rôle du couplage de la cellule cible. // V₁A and V₁B primarily engage Gq/11, V₂ primarily Gs. Desmopressin is an analogue that acts as a V₂ agonist. Renal responses illustrate the importance of target-cell coupling.
+La même séquence peptidique peut recruter des seconds messagers différents selon le récepteur. // The same peptide sequence can recruit different second messengers through different receptors.
+Les récepteurs V₁ et V₂ sont deux canaux laissant directement passer l’eau. // V₁ and V₂ receptors are both channels directly conducting water.
+Un oscillateur de période 24 h est avancé de 3 h. Quelle est la grandeur du déphasage en degrés ? // A 24-hour oscillator advances by 3 hours. What is the magnitude of the phase shift in degrees?
+45 | 360 × 3/24 = 45°.
+
+substance-p perception m2-synapse proteines-g agonistes enkephaline glutamate
+Substance P // Substance P
+Certaines afférences nociceptives libèrent cette tachykinine avec du glutamate dans la corne dorsale. Les deux signaux produisent des réponses de cinétiques différentes et contribuent à la transmission sensorielle. // Some nociceptive afferents release this tachykinin alongside glutamate in the dorsal horn. The two signals evoke responses with different time courses and contribute to sensory transmission.
+Un précurseur codé par TAC1 est clivé et maturé en un peptide amidé de onze résidus. Des vésicules à cœur dense le transportent et le libèrent par exocytose. Diffusion et peptidases extracellulaires limitent son action. // A precursor encoded by TAC1 is cleaved and processed into an amidated eleven-residue peptide. Dense-core vesicles transport and release it by exocytosis. Diffusion and extracellular peptidases limit its action.
+La substance P active préférentiellement NK₁, un récepteur couplé aux protéines G. L’aprépitant antagonise NK₁. Dans une réponse mixte, la composante rapide glutamatergique peut persister. // Substance P preferentially activates NK₁, a G-protein-coupled receptor. Aprepitant antagonises NK₁. In a mixed response the fast glutamatergic component can persist.
+La colibération permet d’associer une composante rapide à une modulation plus prolongée. // Corelease allows a fast component to coexist with more prolonged modulation.
+La présence d’une réponse rapide exclut toute libération de neuropeptide par la terminaison. // A fast response rules out neuropeptide release by the terminal.
+Dans un modèle additif, la charge totale vaut 90 fC, dont 36 fC pour la composante NK₁. Quel pourcentage subsiste quand cette composante est supprimée ? // In an additive model total charge is 90 fC, including 36 fC from the NK₁ component. What percentage remains when that component is removed?
+60 | 100 × (90−36)/90 = 60 %.

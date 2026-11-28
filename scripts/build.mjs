@@ -74,10 +74,10 @@ async function build(lang) {
 <title>Brain Explorer · ${t('Atlas des fonctions cognitives','Atlas of cognitive functions')}</title>
 <meta name="description" content="${t('Explorer les fonctions cognitives et leurs liens avec les sciences quantitatives.','Explore human cognition and its connections to the quantitative sciences.')}">
 <script src="./assets/language.js"></script><link rel="stylesheet" href="./assets/style.css">
-<script defer src="./assets/navigation.js"></script><script defer src="./assets/storage.js"></script><script defer src="./assets/coursework.js"></script><script defer src="./assets/labs.js"></script><script defer src="./assets/journey.js"></script></head>
+<script defer src="./assets/molecule.js"></script><script defer src="./assets/navigation.js"></script><script defer src="./assets/storage.js"></script><script defer src="./assets/coursework.js"></script><script defer src="./assets/labs.js"></script><script defer src="./assets/journey.js"></script></head>
 <body><a class="skip" href="#carte">${t('Accéder à la carte','Skip to map')}</a>
 <header><div class="wrap bar"><a class="brand" href="#accueil"><span class="mark" aria-hidden="true">◎</span> Brain Explorer</a>
-<nav aria-label="${t('Navigation principale','Main navigation')}"><a href="#carte">${t('Carte','Map')}</a><a href="#programme">${t('Programme','Curriculum')}</a><a href="#cerveau-3d">${t('Cerveau 3D','3D brain')}</a><a href="#parcours">${journey}</a><a href="#reperes">${t('Repères','About')}</a><a href="${science}">Science Explorer</a>${languageLink}</nav></div></header>
+<nav aria-label="${t('Navigation principale','Main navigation')}"><a href="#carte">${t('Carte','Map')}</a><a href="#neurotransmetteurs">${t('Neurotransmetteurs','Neurotransmitters')}</a><a href="#programme">${t('Programme','Curriculum')}</a><a href="#cerveau-3d">${t('Cerveau 3D','3D brain')}</a><a href="#parcours">${journey}</a><a href="#reperes">${t('Repères','About')}</a><a href="${science}">Science Explorer</a>${languageLink}</nav></div></header>
 <main><section class="hero" id="accueil"><div class="wrap cover"><div class="intro">
 <p class="kicker">${t('Atlas de neurosciences cognitives','Cognitive neuroscience atlas')}</p><h1>${t('Les fonctions<br><em>cognitives</em>','Cognitive<br><em>functions</em>')}</h1>
 <p class="deck">${t('Comment passe-t-on d’un signal sensoriel à une décision, à un souvenir ou à un geste&nbsp;?', 'How do we get from a sensory signal to a decision, a memory or a movement?')}</p>
