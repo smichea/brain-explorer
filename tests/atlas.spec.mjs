@@ -56,7 +56,7 @@ test('a graded learning path resumes across language, reload and profile transfe
     buffer:Buffer.from(JSON.stringify({format:'brain-explorer-path',version:1,profile:{name:'Old',visits:[],reviews:[]}})) });
   await expect(page.locator('#study-summary')).toBeEmpty();
   await page.locator('#import').setInputFiles(backup);
-  await expect(page.locator('#study-summary')).toContainText('1/95');
+  await expect(page.locator('#study-summary')).toContainText('1/100');
   await expect(page.locator('#active-route a').last()).toHaveAttribute('href','#unit-cue-fusion');
 });
 
@@ -64,7 +64,7 @@ test('both catalogues cover every subdomain and every lesson link resolves', asy
   for (const path of ['/?lang=fr','/en.html']) {
     await page.goto(path);
     await expect(page.locator('.leaves a')).toHaveCount(84);
-    await expect(page.locator('#unit-library .unit-entry')).toHaveCount(95);
+    await expect(page.locator('#unit-library .unit-entry')).toHaveCount(100);
     await expect(page.locator('#unit-library .route-entry')).toHaveCount(6);
     const failures=await page.evaluate(()=>[...document.querySelectorAll('a[href^="#"]')]
       .map(a=>a.hash.slice(1)).filter(id=>!document.getElementById(id)));
