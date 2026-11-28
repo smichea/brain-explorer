@@ -88,3 +88,21 @@ body:has(dialog[open]) { overflow: hidden; }
   .grid, .notegrid { grid-template-columns: 1fr; }
   .branches { padding-left: .3rem; }
 }
+nav { flex-wrap: wrap; }
+.journey { padding-block: 2rem 3rem; border-top: 1px solid var(--rule); }
+.journey h2, .journey h3, .journey p:not(:empty), .journey details { margin-bottom: .65rem; }
+.journey h3 { font: 600 1.35rem var(--serif); }
+.journey button, .journey select, .journey input { font: inherit; max-width: 100%; }
+.journey button, .journey select { padding: .4rem .65rem; border: 1px solid #71897c; background: #f9fbf8; border-radius: .35rem; color: inherit; cursor: pointer; }
+.journey button:hover { background: #e1ebe2; }
+summary { cursor: pointer; }
+.profile-bar, .profile-tools, .sheet-links, .review-actions { display: flex; flex-wrap: wrap; align-items: baseline; gap: .65rem 1.25rem; }
+.profile-tools { margin-block: .8rem; }
+.profile-bar { padding-block: .8rem; }
+.profile-bar details { flex: 1 1 16rem; }
+.learning-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 2rem; }
+.learning-grid > div { border-top: 2px solid #647e6f; padding-top: 1rem; }
+.sheet-links { padding: 0 2.4rem 1.5rem; }
+.entry details { margin-top: .6rem; }
+.journey ol { padding-left: 1.5rem; max-height: 20rem; overflow: auto; }
+#practice details { margin-block: .7rem; }

@@ -1,5 +1,7 @@
 # Carte des fonctions cognitives
 
+[English](MAP.md)
+
 4 familles, 16 domaines et 84 sous-domaines. Les familles regroupent les fonctions par question de recherche. Un même comportement peut mobiliser plusieurs domaines. Le développement, la plasticité et les différences individuelles se retrouvent dans toute la carte.
 
 | Famille | Domaines |
