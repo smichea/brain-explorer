@@ -14,6 +14,12 @@ Six parcours proposent des séquences transversales. Quatre enquêtes replacent 
 
 All 84 lessons have a worked practical activity and an interpretation quiz. Six suggested paths and four source-linked investigations connect the topics. A profile remembers the selected route, the last lesson and which activities and quizzes have been passed. Only passing both marks a lesson complete.
 
+## Master 2
+
+Les 26 séminaires et activités de niveau M2 sont répartis en trois parcours avec suivi individuel. Ils relient les circuits à la neuro-ingénierie, la mesure à la modélisation, et les questions cognitives à la conception d’une recherche. Le projet final inclut un jeu de données par essai, une analyse de référence et une soutenance à préparer. [Programme français](https://smichea.github.io/brain-explorer/?lang=fr#master) · [Correspondance avec les cursus universitaires](docs/programmes-m2.md)
+
+The 26 advanced units form three paths covering neural circuits and engineering, measurement and modelling, and cognitive research design. The final project asks learners to compare two perceptual models on held-out participants, write a report and defend a follow-up experiment. [Master’s curriculum in English](https://smichea.github.io/brain-explorer/en.html#master)
+
 ## Anatomie 3D / 3D anatomy
 
 [Explorer le modèle](https://smichea.github.io/brain-explorer/?lang=fr#cerveau-3d) · [Explore in English](https://smichea.github.io/brain-explorer/en.html#cerveau-3d)

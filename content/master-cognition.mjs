@@ -29,5 +29,21 @@ export const cognition = [
     answer:22,solution:'58 − 12 × (5−2) = 22 ms.',
     correct:['Comparer les prédictions hors échantillon à un modèle enrichi permet de tester le gain de la réanalyse.','Compare held-out predictions with an expanded model to test the benefit of including reanalysis.'],
     distractor:['Tout résidu lexical mesure directement, sans confusion possible, la réanalyse syntaxique.','Every lexical residual directly and unambiguously measures syntactic reanalysis.']
+  },
+  {
+    id:'m2-mechanism',domain:'raisonnement',title:['Quand deux mécanismes prédisent la même observation','When two mechanisms predict the same observation'],
+    teaching:['Deux architectures cognitives peuvent rendre compte des mêmes temps de réponse moyens. Pour les départager, dérivez une prédiction sous une manipulation nouvelle avant de recueillir les données. Un résultat inattendu met en jeu le mécanisme et les hypothèses auxiliaires, par exemple la fidélité de la manipulation et du modèle de mesure.','Two cognitive architectures may explain the same mean response times. To distinguish them, derive predictions for a new manipulation before collecting data. A surprising result challenges the mechanism together with auxiliary assumptions such as manipulation fidelity and the measurement model.'],
+    task:['Les modèles A et B prédisent tous deux 600 ms au repos. Sous double tâche ils prédisent respectivement 620 et 680 ms. On mesure 665 ms avec une erreur standard de 15 ms. Sous bruit gaussien de même variance et prédictions fixées, calculez le logarithme naturel du rapport de vraisemblances log[L(B)/L(A)].','Models A and B both predict 600 ms at rest. Under dual task they predict 620 and 680 ms respectively. The observed mean is 665 ms with standard error 15 ms. Assuming equal Gaussian noise and fixed predictions, calculate the natural log likelihood ratio log[L(B)/L(A)].'],
+    answer:4,solution:'[(665−620)² − (665−680)²] / (2 × 15²) = 4.',
+    correct:['B prédit mieux cette observation sous les hypothèses spécifiées. Un troisième mécanisme pourrait faire la même prédiction.','B predicts this observation better under the specified assumptions. A third mechanism could share its prediction.'],
+    distractor:['Le rapport établit que B est le seul mécanisme capable de produire les données.','The ratio establishes B as the only mechanism capable of generating the data.']
+  },
+  {
+    id:'m2-application',domain:'decision',title:['Évaluer une aide cognitive en situation','Evaluating a cognitive aid in context'],
+    teaching:['Un signal d’aide sollicite une attention limitée. Sa valeur dépend de la fréquence des événements et des coûts associés aux omissions et aux fausses alertes. Évaluez deux seuils sur un échantillon indépendant en conservant les fréquences attendues en situation. Vérifiez ensuite si les utilisateurs adaptent leur comportement avec le temps.','An assistive cue competes for limited attention. Its value depends on event frequency and the costs of misses and false alarms. Compare two thresholds on an independent sample retaining expected deployment frequencies. Then examine whether users adapt their behaviour over time.'],
+    task:['Sur les mêmes 1 000 occasions, A donne 4 omissions et 80 fausses alertes, B en donne 10 et 30. Une omission coûte 12 unités, une fausse alerte 1. Calculez le coût de B moins celui de A. À quel coût relatif le classement s’inverserait-il ?','Across the same 1,000 opportunities A yields 4 misses and 80 false alarms, B yields 10 and 30. Each miss costs 12 units and each false alarm costs 1. Compute cost of B minus cost of A. At what relative cost would the ranking switch?'],
+    answer:22,solution:'(10−4) × 12 + (30−80) = 22.  6c − 50 = 0 ⇒ c = 50/6.',
+    correct:['Une variation du coût des omissions peut modifier le seuil préféré.','Changing the cost of a miss can change the preferred threshold.'],
+    distractor:['Le nombre brut d’erreurs identifie toujours le meilleur seuil pour les utilisateurs.','Raw error count always identifies the best threshold for users.']
   }
 ];

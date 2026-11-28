@@ -56,7 +56,7 @@ test('a graded learning path resumes across language, reload and profile transfe
     buffer:Buffer.from(JSON.stringify({format:'brain-explorer-path',version:1,profile:{name:'Old',visits:[],reviews:[]}})) });
   await expect(page.locator('#study-summary')).toBeEmpty();
   await page.locator('#import').setInputFiles(backup);
-  await expect(page.locator('#study-summary')).toContainText('1/103');
+  await expect(page.locator('#study-summary')).toContainText('1/114');
   await expect(page.locator('#active-route a').last()).toHaveAttribute('href','#unit-cue-fusion');
 });
 
@@ -64,8 +64,12 @@ test('both catalogues cover every subdomain and every lesson link resolves', asy
   for (const path of ['/?lang=fr','/en.html']) {
     await page.goto(path);
     await expect(page.locator('.leaves a')).toHaveCount(84);
-    await expect(page.locator('#unit-library .unit-entry')).toHaveCount(103);
-    await expect(page.locator('#unit-library .route-entry')).toHaveCount(6);
+    await expect(page.locator('#unit-library .unit-entry')).toHaveCount(114);
+    await expect(page.locator('#unit-library .route-entry')).toHaveCount(9);
+    const seminarLinks = await page.locator('#master a[href^="#unit-m2-"]').evaluateAll(nodes => nodes.map(node => node.hash).sort());
+    const pathwayLinks = await page.locator('[id^="route-master-"] ol a').evaluateAll(nodes => nodes.map(node => node.hash).sort());
+    expect(seminarLinks).toHaveLength(26);
+    expect(pathwayLinks).toEqual(seminarLinks);
     const failures=await page.evaluate(()=>[...document.querySelectorAll('a[href^="#"]')]
       .map(a=>a.hash.slice(1)).filter(id=>!document.getElementById(id)));
     expect(failures).toEqual([]);

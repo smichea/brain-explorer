@@ -85,7 +85,7 @@ export function curriculum(en, localized, esc) {
     <p>${t('Choisissez un itinéraire ou ouvrez une leçon depuis les sous-domaines de la carte.','Choose a route or open a lesson from the subdomains on the map.')}</p>
     <div class="learning-grid"><div><h3>${t('Parcours conseillés','Suggested paths')}</h3><ul>${routeLinks}</ul></div>
     <div><h3>${t('Enquêtes historiques','Historical investigations')}</h3><ul>${missions.map(m=>`<li>${m.year} · ${linkTo(m.id)}</li>`).join('')}</ul></div></div>
-    <section id="master"><h3>${t('Séminaires de Master 2','Master’s year 2 seminars')}</h3><p>${t('Neurosciences cognitives et computationnelles · méthodes quantitatives','Cognitive and computational neuroscience · quantitative methods')}</p><ul>${master.map(m=>`<li>${linkTo(m.id)}</li>`).join('')}</ul></section>
+    <section id="master"><h3>${t('Séminaires de Master 2','Master’s year 2 seminars')}</h3><p>${t('Neurosciences cognitives et computationnelles · méthodes quantitatives','Cognitive and computational neuroscience · quantitative methods')}</p><div class="learning-grid">${routes.filter(r=>r.id.startsWith('master-')).map(r=>`<div><h4><a href="#route-${r.id}">${esc(r.title[i])}</a></h4><ol>${r.steps.map(id=>`<li>${linkTo(id)}</li>`).join('')}</ol></div>`).join('')}</div></section>
     <div hidden id="unit-library">${[...catalog.values()].map(unit).join('')}${routeViews}</div></section>`;
   return { domainLinks, section, catalog };
 }

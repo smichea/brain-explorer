@@ -1,10 +1,12 @@
 // Original quantitative seminars. Each exercise uses simulated observations.
 import { cognition } from './master-cognition.mjs';
+import { methods } from './master-methods.mjs';
 import { circuits } from './master-circuits.mjs';
 
 export const master = [
   ...circuits,
   ...cognition,
+  ...methods,
   {
     id:'m2-membrane', domain:'action', title:['Inférer la conductance membranaire','Inferring membrane conductance'],
     teaching:['Sous le seuil, C dV/dt = −g(V−E) + I. Un échelon de courant produit une relaxation exponentielle de constante τ = C/g et un plateau ΔV = I/g. Le plateau seul identifie g, tandis que le transitoire contraint C. Ajuster conjointement plusieurs amplitudes permet de chercher une violation de la linéarité dans les résidus.',
