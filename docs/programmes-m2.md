@@ -10,4 +10,4 @@ Deux maquettes servent de points de comparaison initiaux. Paris-Saclay détaille
 | Systèmes dynamiques | Analyser la stabilité locale d’un circuit récurrent | Bifurcations, synchronisation et modèles non linéaires |
 | Décodage et neuro-ingénierie | Évaluer un décodeur entre participants | Interfaces, délais et stabilité en boucle fermée |
 | Cognition humaine | Étudier attention, mémoire, langage et conscience dans les 84 leçons initiales | Confronter des modèles et tester des dissociations au niveau M2 |
-| Méthodologie et recherche | Distinguer unités de mesure et unités d’inférence | Projet reproductible avec données, modèles concurrents, rapport et soutenance |
+| Méthodologie et recherche | [Projet sur la pondération des indices](https://smichea.github.io/brain-explorer/?lang=fr#unit-m2-projet-indices) avec CSV, validation entre personnes, correction Python et consignes de soutenance | Analyse de puissance, recherche bibliographique et critique par les pairs |

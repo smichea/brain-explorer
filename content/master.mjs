@@ -49,4 +49,15 @@ export const master = [
     answer:66.67,solution:'100 × (0.9 + 0.6 + 0.5)/3 = 66.67 %.',
     correct:['Un test par permutation doit respecter la structure d’échangeabilité du protocole.','A permutation test must respect the exchangeability structure of the design.'],distractor:['Mélanger librement tous les essais entre personnes préserve toujours le test nul.','Freely shuffling all trials across individuals always preserves the null test.']
   }
+,
+  {
+    id:'m2-projet-indices',domain:'perception',title:['Projet de recherche · la fiabilité change-t-elle le poids visuel ?', 'Research project · does reliability change visual weight?'],
+    teaching:['Deux hypothèses prédisent la position perçue lorsque le son est à 0° et le flash décalé. M0 attribue un poids visuel fixe. M1 permet un poids différent selon la netteté du flash. Le CSV contient 24 participants simulés, deux conditions et quatre décalages visuels signés en degrés. La dernière colonne est la position rapportée. Précisez avant analyse quelle population et quelle mesure d’erreur répondent à la question.',
+    'Two hypotheses predict perceived position when the sound is at 0° and the flash is displaced. M0 assigns a fixed visual weight. M1 allows separate weights for clear and noisy flashes. The CSV contains 24 simulated participants, two conditions and four signed visual disparities in degrees. The last column is reported position. Specify the target population and loss function before analysis.'],
+    task:['Pour chaque participant, ajustez par moindres carrés sur les 23 autres une droite commune (M0), puis une droite par condition (M1), chacune avec intercept. Calculez sur les essais exclus la racine de l’erreur quadratique moyenne par modèle. Saisissez la moyenne sur les personnes de RMSE(M0) − RMSE(M1), en degrés, arrondie au centième.',
+    'For each participant, fit a common least-squares line (M0) and condition-specific lines (M1), each with intercept, on the other 23 people. Compute each model’s root mean squared error on the held-out trials. Enter the participant-average RMSE(M0) − RMSE(M1) in degrees, rounded to two decimals.'],
+    answer:0.70,solution:'24 évaluations / 24 held-out evaluations · mean(RMSE₀ − RMSE₁) ≈ 0.70°.',
+    correct:['La généralisation à un participant simulé soutient des poids dépendant de la condition. D’autres mécanismes peuvent produire les mêmes pentes.','Generalisation to a simulated participant supports condition-dependent weights. Other mechanisms can produce the same slopes.'],
+    distractor:['Le gain prédictif identifie le mécanisme neural qui réalise le calcul.','The predictive gain identifies the neural mechanism that implements the computation.']
+  }
 ];
