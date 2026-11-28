@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { domains, families, science } from '../content/atlas.mjs';
 import { parts, regionLessons } from '../content/anatomy.mjs';
+import { master } from '../content/master.mjs';
 import { missions, routes } from '../content/missions.mjs';
 
 const lessons = new Map();
@@ -26,7 +27,7 @@ for (const { id } of families) {
       solution, answer:Number(result), correct:bilingual(good), distractor:bilingual(other) });
   }
 }
-const units = [...lessons.values()].flat().concat(missions);
+const units = [...lessons.values()].flat().concat(missions,master);
 if (new Set(units.map(u=>u.id)).size !== units.length) throw Error('Duplicate learning unit');
 for (const domain of domains) if (lessons.get(domain.id)?.length !== domain.topics.length) throw Error('Coverage: ' + domain.id);
 for (const route of routes) if (route.steps.some(id=>!units.some(u=>u.id===id))) throw Error('Invalid route: ' + route.id);
@@ -42,7 +43,7 @@ export function curriculum(en, localized, esc) {
     lessons.get(d.id).forEach((u,n) => catalog.set(u.id, {...u, name:d.topics[n]}));
     domainLinks.set(d.id, lessons.get(d.id).map(u=>linkTo(u.id)));
   }
-  for (const m of missions) catalog.set(m.id, {...m,name:m.title[i]});
+  for (const m of [...missions,...master]) catalog.set(m.id, {...m,name:m.title[i]});
   const routeLinks = routes.map(r=>`<li><a href="#route-${r.id}">${esc(r.title[i])}</a><p>${esc(r.blurb[i])}</p></li>`).join('');
   function unit(u) {
     const labs={stroop:'stroop',ebbinghaus:'recall',shepard:'rotation','mental-rotation':'rotation','cue-fusion':'fusion','reward-update':'reward'};
@@ -83,6 +84,7 @@ export function curriculum(en, localized, esc) {
     <p>${t('Choisissez un itinéraire ou ouvrez une leçon depuis les sous-domaines de la carte.','Choose a route or open a lesson from the subdomains on the map.')}</p>
     <div class="learning-grid"><div><h3>${t('Parcours conseillés','Suggested paths')}</h3><ul>${routeLinks}</ul></div>
     <div><h3>${t('Enquêtes historiques','Historical investigations')}</h3><ul>${missions.map(m=>`<li>${m.year} · ${linkTo(m.id)}</li>`).join('')}</ul></div></div>
+    <section id="master"><h3>${t('Séminaires de Master 2','Master’s year 2 seminars')}</h3><p>${t('Neurosciences cognitives et computationnelles · méthodes quantitatives','Cognitive and computational neuroscience · quantitative methods')}</p><ul>${master.map(m=>`<li>${linkTo(m.id)}</li>`).join('')}</ul></section>
     <div hidden id="unit-library">${[...catalog.values()].map(unit).join('')}${routeViews}</div></section>`;
   return { domainLinks, section, catalog };
 }
