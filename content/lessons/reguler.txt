@@ -1,0 +1,143 @@
+@affect
+valence-arousal 4
+La valence situe une expérience sur un axe agréable-désagréable. L’activation décrit son intensité mobilisatrice. Deux stimuli de même valence peuvent donc différer en activation. // Valence places an experience on a pleasant–unpleasant axis. Arousal describes its activating intensity. Two stimuli with the same valence can differ in arousal.
+Deux images ont la même valence. Sur une échelle d’activation de 1 à 9, leurs moyennes sont 3 et 7. Quelle distance sur cet axe ? // Two images have the same valence. Their mean ratings on a 1-to-9 arousal scale are 3 and 7. What is their distance on this axis?
+|7 − 3| = 4
+Traiter ces notes comme des distances suppose une approximation d’échelle d’intervalle. // Treating ratings as distances assumes an approximately interval scale.
+Un écart d’activation de quatre points impose le même écart de valence. // A four-point arousal gap requires the same valence gap.
+
+safety 0.4
+Un signal de sécurité peut prédire l’absence d’un événement menaçant. Comparer les attentes conditionnelles aide à distinguer la discrimination des indices d’une variation globale de vigilance. // A safety cue can predict the absence of a threatening event. Comparing conditional expectations helps distinguish cue discrimination from a global shift in vigilance.
+Dans un jeu simulé, une perte suit l’indice A dans 6 cas sur 10 et B dans 2 sur 10. Estimez P(perte | A) − P(perte | B). // In a simulated game a loss follows cue A on 6 of 10 trials and B on 2 of 10. Estimate P(loss | A) − P(loss | B).
+6/10 − 2/10 = 0.4
+La différence porte sur les contingences de ce jeu. // The difference concerns contingencies in this game.
+La différence quantifie directement la peur ressentie par chaque participant. // The difference directly quantifies every participant’s felt fear.
+
+reward-anticipation 3
+Le plaisir rapporté lors de la consommation et la motivation à obtenir un résultat peuvent diverger. Une valeur attendue pondère les résultats possibles par leurs probabilités ; elle ne décrit pas à elle seule le plaisir éprouvé. // Reported pleasure at consumption and motivation to obtain an outcome can diverge. Expected value weights outcomes by probability and does not alone describe experienced pleasure.
+Une option donne 12 points avec probabilité 0,25 et zéro sinon. Quelle est son espérance en points ? // An option gives 12 points with probability 0.25 and zero otherwise. What is its expected value in points?
+0.25 × 12 + 0.75 × 0 = 3
+Le choix d’une option dépend aussi de l’utilité subjective des points. // Choice can also depend on subjective utility of the points.
+Une espérance de trois points impose un paiement de trois points à chaque essai. // An expectation of three points implies payment of three points on every trial.
+
+effort 4
+Dans un modèle simple, la valeur nette d’une action combine bénéfice et coût d’effort. Un point d’indifférence permet de convertir l’effort en unités de récompense sous les hypothèses du modèle. // In a simple model, net action value combines benefit and effort cost. An indifference point can express effort in reward units under the model assumptions.
+Une option facile vaut 6 points. Une option difficile à 10 points est jugée équivalente. Avec utilité linéaire, quel coût supplémentaire en points ? // An easy option is worth 6 points. A difficult option worth 10 is judged equivalent. With linear utility, what is the extra effort cost in points?
+10 − 6 = 4
+Une utilité non linéaire changerait la conversion entre points et coût subjectif. // Nonlinear utility would change the conversion from points to subjective cost.
+L’indifférence identifie à elle seule la dépense énergétique musculaire. // Indifference alone identifies muscular energy expenditure.
+
+reappraisal 2
+La réévaluation change l’interprétation d’une situation. Mesurer le ressenti, les expressions et les réponses physiologiques permet d’étudier des composantes qui peuvent évoluer différemment. // Reappraisal changes how a situation is interpreted. Measuring experience, expression and physiological responses captures components that can change differently.
+Pour les mêmes images, les notes moyennes d’affect négatif sont 6 en observation et 4 en réévaluation. Quelle réduction en points ? // For the same images mean negative-affect ratings are 6 during viewing and 4 during reappraisal. What is the reduction in points?
+6 − 4 = 2
+Contrebalancer l’ordre aide à distinguer réévaluation et habituation. // Counterbalancing order helps separate reappraisal from habituation.
+Une baisse du rapport subjectif garantit une baisse identique de tous les marqueurs corporels. // A lower self-report guarantees an identical decrease in every bodily measure.
+
+@decision
+accumulation 0.8
+Dans un modèle d’accumulation, chaque observation apporte un incrément d’évidence. Une décision survient au franchissement d’une borne. Une même réponse finale peut suivre des trajectoires d’évidence différentes. // In an accumulation model each observation contributes an evidence increment. A decision occurs at a bound crossing. The same final response can follow different evidence trajectories.
+En partant de zéro et sans borne intermédiaire, additionnez les incréments +0,4, −0,2 et +0,6. Quelle évidence finale ? // Starting at zero without an intermediate bound, add increments +0.4, −0.2 and +0.6. What is final evidence?
+0.4 − 0.2 + 0.6 = 0.8
+Le moment du franchissement dépend de l’ordre des incréments. // Crossing time depends on increment order.
+Permuter les incréments laisse toujours inchangé le temps du premier franchissement. // Permuting increments always preserves first crossing time.
+
+risk 4
+Le risque décrit ici des probabilités connues, l’ambiguïté une information incomplète sur ces probabilités. Une même espérance monétaire peut correspondre à des distributions et préférences différentes. // Risk here denotes known probabilities, ambiguity incomplete information about them. Equal monetary expectations can correspond to different distributions and preferences.
+Une loterie paie 10 avec probabilité 0,4 et zéro sinon. Quel paiement certain a la même espérance ? // A lottery pays 10 with probability 0.4 and zero otherwise. What certain payment has the same expectation?
+0.4 × 10 = 4
+Un équivalent certain inférieur à quatre peut être compatible avec une utilité concave. // A certainty equivalent below four can be consistent with concave utility.
+Toute personne maximisant son utilité doit être indifférente à quatre, quelle que soit sa fonction d’utilité. // Every utility maximiser must be indifferent at four regardless of utility function.
+
+discounting 50
+Le choix intertemporel compare des résultats séparés par un délai. Une actualisation hyperbolique V = A/(1 + kD) exige que k et D utilisent des unités de temps compatibles. // Intertemporal choice compares outcomes separated by delays. Hyperbolic discounting V = A/(1 + kD) requires compatible time units for k and D.
+Avec A = 100, k = 0,1 par jour et D = 10 jours, calculez V. // For A = 100, k = 0.1 per day and D = 10 days, calculate V.
+100 / (1 + 0.1 × 10) = 50
+Un seul point d’indifférence ne départage guère formes hyperbolique et exponentielle. // One indifference point poorly distinguishes hyperbolic and exponential forms.
+La forme de la courbe est définitivement établie par une seule mesure à dix jours. // One measurement at ten days establishes the curve shape definitively.
+
+exploration 5
+Une stratégie exploratoire peut attribuer un bonus aux options incertaines. Dans un indice Q + βσ, augmenter β accroît le poids de l’incertitude même à moyenne estimée égale. // An exploratory policy can assign a bonus to uncertain options. In an index Q + βσ, raising β increases the weight of uncertainty at the same estimated mean.
+Une option a une valeur estimée de 3, une incertitude de 1 et β = 2. Calculez son indice. // An option has estimated value 3, uncertainty 1 and β = 2. Compute its index.
+3 + 2 × 1 = 5
+Choisir une option incertaine peut informer les décisions ultérieures. // Choosing an uncertain option can inform later decisions.
+Un bonus d’exploration garantit que l’option donnera une récompense plus élevée à cet essai. // An exploration bonus guarantees a higher reward on that trial.
+
+speed-accuracy 8
+Demander de répondre vite peut abaisser la quantité d’évidence exigée avant décision. Il faut examiner conjointement temps et exactitude ; les comparer séparément peut masquer un compromis. // Asking for speed can lower the evidence required before a decision. Examine latency and accuracy jointly, since separate comparisons can hide a trade-off.
+La consigne précise donne 94 % de bonnes réponses et la consigne rapide 86 %. Calculez le coût d’exactitude en points. // Accuracy instructions yield 94% correct and speed instructions 86%. Compute accuracy cost in points.
+94 − 86 = 8
+Ajuster les distributions de temps et d’erreurs aide à départager seuil et qualité d’évidence. // Fitting latency and error distributions helps distinguish threshold from evidence quality.
+Le seul temps moyen permet d’identifier sans ambiguïté le seuil de décision. // Mean response time alone uniquely identifies the decision threshold.
+
+@conscience
+masking 30
+Un masque présenté après une cible peut modifier son identification. Le délai de début à début et l’intervalle entre la fin de la cible et le début du masque sont deux paramètres différents. // A mask following a target can change identification. Onset-to-onset delay and the interval from target offset to mask onset are two different parameters.
+Une cible commence à 0 ms et dure 20 ms. Le masque débute à 50 ms. Quel intervalle vide sépare les deux, en ms ? // A target begins at 0 ms and lasts 20 ms. The mask starts at 50 ms. What is the blank interval in ms?
+50 − 20 = 30 ms
+Le délai de début à début vaut ici 50 ms. // Onset-to-onset delay here is 50 ms.
+Conserver le délai de début à début conserve toujours l’intervalle vide si la durée de cible change. // Holding onset delay fixed always preserves the blank interval when target duration changes.
+
+subjective-report 0.65
+Une réponse objective et un rapport de visibilité apportent des informations distinctes. Une performance mesurée parmi les essais déclarés invisibles dépend du critère de rapport, du nombre d’essais et de la règle de sélection. // Objective responses and visibility reports provide distinct information. Performance among trials reported unseen depends on report criterion, trial count and selection rule.
+Parmi 20 essais déclarés invisibles en choix forcé, 13 réponses sont correctes. Estimez la proportion observée. // Among 20 forced-choice trials reported unseen, 13 answers are correct. Estimate the observed proportion.
+13 / 20 = 0.65
+Il faut quantifier l’incertitude et examiner le critère subjectif avant une conclusion. // Quantify uncertainty and examine subjective criterion before drawing a conclusion.
+Treize réponses correctes suffisent à établir avec certitude une perception inconsciente. // Thirteen correct answers establish unconscious perception with certainty.
+
+confidence 10
+La calibration compare la confiance annoncée et la fréquence de réussite pour cette confiance. La discrimination métacognitive demande aussi si les réponses correctes reçoivent plus de confiance que les erreurs. // Calibration compares stated confidence with accuracy at that confidence. Metacognitive discrimination also asks whether correct responses receive more confidence than errors.
+Sur 50 réponses à 80 % de confiance, 35 sont correctes. Calculez la surconfiance en points de pourcentage. // Out of 50 responses given with 80% confidence, 35 are correct. Compute overconfidence in percentage points.
+80 − 100 × 35/50 = 10
+Une calibration moyenne parfaite peut coexister avec une faible discrimination entre essais. // Perfect average calibration can coexist with poor discrimination across trials.
+Une surconfiance de dix points indique que chaque réponse est erronée à dix pour cent. // Ten points of overconfidence mean every single response is ten percent wrong.
+
+agency 40
+Le sentiment d’agentivité concerne l’attribution d’une conséquence à sa propre action. Un raccourcissement subjectif du délai action-effet peut fournir un indice indirect ; attentes temporelles et attention peuvent également le modifier. // Sense of agency concerns attributing a consequence to one's own action. A shorter perceived action–effect delay can be an indirect index. Temporal expectations and attention can also alter it.
+Un délai physique de 250 ms est estimé à 210 ms. Calculez la compression apparente en ms. // A physical delay of 250 ms is estimated as 210 ms. Compute apparent compression in ms.
+250 − 210 = 40 ms
+Comparer à une condition passive de même prédictibilité renforce le test. // A passive condition with matched predictability strengthens the test.
+Toute erreur temporelle prouve un sentiment conscient d’agentivité. // Every timing error proves a conscious sense of agency.
+
+mind-wandering 30
+Des sondes distribuées pendant une tâche échantillonnent l’état mental déclaré à certains instants. L’estimation de fréquence dépend du mode d’échantillonnage et de la compréhension des catégories de réponse. // Probes delivered during a task sample reported mental state at particular moments. Frequency estimates depend on sampling and on how response categories are understood.
+Sur 40 sondes à instants aléatoires, 12 indiquent une pensée hors tâche. Quelle fréquence en pourcentage ? // Of 40 randomly timed probes, 12 report off-task thought. What is the percentage frequency?
+100 × 12 / 40 = 30 %
+Des sondes déclenchées uniquement après erreur échantillonneraient une autre population d’instants. // Probing only after errors would sample a different population of moments.
+Douze sondes hors tâche impliquent exactement douze épisodes distincts. // Twelve off-task probes imply exactly twelve separate episodes.
+
+@rythmes
+interoception 0.7
+L’interoception concerne les signaux de l’état interne. Distinguer des signaux synchrones ou décalés d’un rythme corporel teste une discrimination ; la croyance sur ses propres capacités demande une mesure de confiance distincte. // Interoception concerns signals about internal state. Discriminating signals synchronous with or delayed from a body rhythm tests discrimination. Beliefs about this ability require a separate confidence measure.
+Dans un jeu de discrimination de séquences simulées, 28 décisions sur 40 sont correctes. Calculez l’exactitude en fraction. // In a simulated sequence-discrimination game, 28 of 40 decisions are correct. Compute accuracy as a fraction.
+28 / 40 = 0.7
+Des séquences simulées peuvent tester la méthode sans mesurer la sensibilité corporelle réelle. // Simulated sequences can test the method without measuring actual bodily sensitivity.
+Réussir ce jeu détermine directement la sensibilité aux battements de son propre cœur. // Success in this game directly determines sensitivity to one's own heartbeat.
+
+homeostasis 2
+Un modèle de rétroaction négative compare une variable interne à une référence et agit dans le sens qui réduit l’écart. Les gains et délais de la boucle déterminent la dynamique. Les unités arbitraires d’un modèle ne constituent pas une mesure physiologique. // A negative-feedback model compares an internal variable with a reference and acts to reduce deviation. Loop gain and delay shape the dynamics. Arbitrary model units are not physiological measurements.
+Dans un modèle discret, référence = 10, état = 6 et gain = 0,5. Quel incrément vaut gain × (référence − état) ? // In a discrete model, reference = 10, state = 6 and gain = 0.5. What increment equals gain × (reference − state)?
+0.5 × (10 − 6) = 2
+Le nouvel état vaut huit si cet incrément s’ajoute sans autre perturbation. // The new state is eight if the increment is added without another disturbance.
+Un incrément positif de deux écarte ici l’état de sa référence. // A positive increment of two moves this state away from its reference.
+
+arousal 5
+L’éveil rend possibles des réponses soutenues, mais la vigilance varie même chez une personne éveillée. La queue lente des temps de réaction peut révéler des lapsus que la médiane masque. // Arousal supports sustained responding, yet vigilance fluctuates even while awake. The slow tail of reaction times can reveal lapses hidden by the median.
+Dans deux blocs simulés de 100 essais chacun, 7 latences dépassent 500 ms en fin de session contre 2 au début. Quelle hausse en points ? // In simulated blocks of 100 trials each, latencies exceed 500 ms seven times late versus twice early. What is the increase in percentage points?
+100 × (7/100 − 2/100) = 5
+Le taux de lapsus dépend du seuil de latence retenu. // Lapse rate depends on the latency threshold chosen.
+Une médiane inchangée exclut une modification de la queue lente. // An unchanged median rules out a change in the slow tail.
+
+circadian 2
+Une phase circadienne se compare sur un cercle de 24 heures. Pour distinguer phase biologique et durée d’éveil, il faut des observations où ces deux facteurs ne varient pas toujours ensemble. // Circadian phase is compared on a 24-hour circle. To distinguish biological phase from time awake, observations must vary these factors at least partly independently.
+Un repère de phase passe de 23 h à 1 h la nuit suivante par le chemin le plus court. De combien d’heures est-il retardé ? // A phase marker moves from 23:00 to 01:00 the next night by the shortest path. How many hours later is it?
+(1 − 23 + 24) mod 24 = 2 h
+Les mesures doivent être alignées sur le cycle avant de moyenner les heures. // Measurements should be aligned on the cycle before averaging clock times.
+La moyenne arithmétique brute de 23 h et 1 h donne le milieu nocturne correct. // The raw arithmetic mean of 23:00 and 01:00 gives the correct overnight midpoint.
+
+stress 8
+Pour étudier l’effet d’un contexte stressant sur la cognition, distinguer les différences initiales, le changement temporel commun et la réponse spécifique à la condition. Une différence de différences retire un changement commun sous une hypothèse de tendances comparables. // To study effects of a stressful context on cognition, distinguish baseline differences, common time trends and condition-specific responses. Difference-in-differences removes a common shift under comparable-trends assumptions.
+Dans des données simulées, l’erreur augmente de 12 points en condition expérimentale et de 4 chez les témoins. Quel contraste de changements ? // In simulated data, error rises by 12 points in the experimental condition and by 4 in controls. What is the contrast of changes?
+12 − 4 = 8
+Le contraste reste dépendant du protocole et de la comparabilité des groupes. // The contrast still depends on design and group comparability.
+Soustraire le témoin élimine automatiquement tout biais de sélection. // Subtracting controls automatically eliminates all selection bias.

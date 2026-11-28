@@ -2,6 +2,7 @@ import { cp, mkdir, writeFile } from 'node:fs/promises';
 import { domains as french, families as groups, science, sources } from '../content/atlas.mjs';
 import * as english from '../content/atlas.en.mjs';
 import { build as bundle } from 'esbuild';
+import { curriculum } from './curriculum.mjs';
 import { anatomyView } from './anatomy-view.mjs';
 import { readings } from '../content/anatomy.mjs';
 import { answers } from '../content/recall.mjs';
@@ -29,6 +30,7 @@ async function build(lang) {
     }
     return en ? { ...d, ...tr, bridge: [tr.bridge[0], d.bridge[1], tr.bridge[1]] } : d;
   });
+  const course = curriculum(en, domains, esc);
   const byId = new Map(domains.map(d => [d.id, d]));
   const members = f => domains.filter(d => d.family === f.id);
   const count = domains.reduce((sum, d) => sum + d.topics.length, 0);
@@ -50,7 +52,7 @@ async function build(lang) {
 
   function familyCard(f) {
     const nodes = members(f).map(d => `<li><a href="#${d.id}" class="node"><span>${esc(d.title)}</span><span class="plus" aria-hidden="true">+</span></a>
-      <ul class="leaves" hidden>${d.topics.map(x => `<li>${esc(x)}</li>`).join('')}</ul></li>`).join('');
+      <ul class="leaves" hidden>${course.domainLinks.get(d.id).map(a => `<li>${a}</li>`).join('')}</ul></li>`).join('');
     return `<section class="family" style="--accent:${f.color}" aria-labelledby="f-${f.id}">
       <h3 id="f-${f.id}">${esc(f.title)}</h3><ul class="branches">${nodes}</ul></section>`;
   }
@@ -59,7 +61,7 @@ async function build(lang) {
     const family = families.find(f => f.id === d.family);
     return `<article id="${d.id}" class="entry" style="--accent:${family.color}">
       <p class="kicker">${esc(family.title)}</p><h2 tabindex="-1">${esc(d.title)}</h2>
-      <p class="lead">${esc(d.intro)}</p>${readings[d.id] ? `<h3>${esc(readings[d.id][0][Number(en)])}</h3><p>${esc(readings[d.id][1][Number(en)])}</p>` : ''}<h3>${sub}</h3><ul class="topics">${d.topics.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <p class="lead">${esc(d.intro)}</p>${readings[d.id] ? `<h3>${esc(readings[d.id][0][Number(en)])}</h3><p>${esc(readings[d.id][1][Number(en)])}</p>` : ''}<h3>${sub}</h3><ul class="topics">${course.domainLinks.get(d.id).map(a => `<li>${a}</li>`).join('')}</ul>
       <h3>${question}</h3><p class="question">${esc(d.question)}</p>
       <details><summary>${t('Piste de réponse','Suggested reasoning')}</summary><p class="answer">${esc(answers[d.id][Number(en)])}</p></details>
       <div class="bridge"><h3>${bridge}</h3>${link(lesson(d), d.bridge[0])}<p>${esc(d.bridge[2])}</p></div>
@@ -72,10 +74,10 @@ async function build(lang) {
 <title>Brain Explorer · ${t('Atlas des fonctions cognitives','Atlas of cognitive functions')}</title>
 <meta name="description" content="${t('Explorer les fonctions cognitives et leurs liens avec les sciences quantitatives.','Explore human cognition and its connections to the quantitative sciences.')}">
 <script src="./assets/language.js"></script><link rel="stylesheet" href="./assets/style.css">
-<script defer src="./assets/navigation.js"></script><script defer src="./assets/storage.js"></script><script defer src="./assets/journey.js"></script></head>
+<script defer src="./assets/navigation.js"></script><script defer src="./assets/storage.js"></script><script defer src="./assets/coursework.js"></script><script defer src="./assets/labs.js"></script><script defer src="./assets/journey.js"></script></head>
 <body><a class="skip" href="#carte">${t('Accéder à la carte','Skip to map')}</a>
 <header><div class="wrap bar"><a class="brand" href="#accueil"><span class="mark" aria-hidden="true">◎</span> Brain Explorer</a>
-<nav aria-label="${t('Navigation principale','Main navigation')}"><a href="#carte">${t('Carte','Map')}</a><a href="#cerveau-3d">${t('Cerveau 3D','3D brain')}</a><a href="#parcours">${journey}</a><a href="#reperes">${t('Repères','About')}</a><a href="${science}">Science Explorer</a>${languageLink}</nav></div></header>
+<nav aria-label="${t('Navigation principale','Main navigation')}"><a href="#carte">${t('Carte','Map')}</a><a href="#programme">${t('Programme','Curriculum')}</a><a href="#cerveau-3d">${t('Cerveau 3D','3D brain')}</a><a href="#parcours">${journey}</a><a href="#reperes">${t('Repères','About')}</a><a href="${science}">Science Explorer</a>${languageLink}</nav></div></header>
 <main><section class="hero" id="accueil"><div class="wrap cover"><div class="intro">
 <p class="kicker">${t('Atlas de neurosciences cognitives','Cognitive neuroscience atlas')}</p><h1>${t('Les fonctions<br><em>cognitives</em>','Cognitive<br><em>functions</em>')}</h1>
 <p class="deck">${t('Comment passe-t-on d’un signal sensoriel à une décision, à un souvenir ou à un geste&nbsp;?', 'How do we get from a sensory signal to a decision, a memory or a movement?')}</p>
@@ -84,7 +86,8 @@ async function build(lang) {
 <section id="carte" class="wrap map"><div class="mapbar"><div><h2>${t('Carte des domaines','Domain map')}</h2><p>${t('Ouvrez un domaine pour explorer ses fonctions et ses liens.','Open a domain to explore its functions and connections.')}</p></div>
 <label class="switch" hidden><input id="expand" type="checkbox"> ${t('Afficher les sous-domaines','Show subdomains')}</label></div>
 <div class="grid">${families.map(familyCard).join('')}</div></section>
-${anatomyView(en, domains)}
+${anatomyView(en, domains, course.catalog)}
+${course.section}
 <section id="fiches" class="wrap">${domains.map(entry).join('')}</section>
 <section id="parcours" class="wrap journey"><h2>${journey}</h2>
 <p>${t('Votre profil conserve les fiches consultées et les révisions dans ce navigateur. Exportez-le pour changer d’appareil.','Your profile keeps your reading history and reviews in this browser. Export it to move to another device.')}</p>
@@ -95,7 +98,7 @@ ${anatomyView(en, domains)}
 <form id="create-profile"><label>${t('Nom du nouveau profil','New profile name')} <input name="name" required maxlength="60"></label> <button>${t('Créer','Create')}</button></form>
 <button id="export">${t('Exporter ce profil','Export this profile')}</button><label>${t('Importer dans un nouveau profil','Import into a new profile')} <input id="import" type="file" accept=".json,application/json"></label>
 </div></details></div>
-<div class="learning-grid"><div><h3>${t('Historique de lecture','Reading history')}</h3><p id="coverage"></p><p id="resume"></p>
+<div class="learning-grid"><div><h3>${t('Historique de lecture','Reading history')}</h3><p id="coverage"></p><p id="resume"></p><p id="study-summary"></p><p id="active-route"></p>
 <details id="timeline"><summary>${t('Voir les visites dans l’ordre','View visits in order')}</summary><ol id="visits"></ol></details></div>
 <div><h3>${t('Révision espacée','Spaced review')}</h3><p id="schedule"></p><div id="practice" aria-live="polite"></div>
 <details id="calendar" hidden><summary>${t('Calendrier par domaine','Review calendar by domain')}</summary><ul id="dates"></ul></details></div></div></div></section>

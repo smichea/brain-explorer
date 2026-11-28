@@ -1,0 +1,143 @@
+@perception
+contrast 0.5
+Un contour se mesure par une variation locale de luminance. Le contraste de Michelson divise la différence des extrêmes par leur somme. Il reste constant si l’on multiplie toutes les luminances par le même facteur. // An edge produces a local change in luminance. Michelson contrast divides the difference between the extremes by their sum. It stays constant when all luminances are scaled by the same factor.
+Une grille alterne 30 et 90 cd/m². Calculez son contraste. // A grating alternates between 30 and 90 cd/m². Calculate its contrast.
+(90 − 30) / (90 + 30) = 0.5
+Doubler les deux luminances préserve le contraste, mais peut modifier l’adaptation visuelle. // Doubling both luminances preserves contrast but may change visual adaptation.
+Doubler les deux luminances double le contraste de Michelson. // Doubling both luminances doubles Michelson contrast.
+
+auditory-scene 6
+Dans un mélange sonore, la régularité temporelle et la séparation spatiale aident à suivre une voix. Le rapport signal/bruit caractérise le mélange physique ; l’intelligibilité dépend aussi du masquage et des indices de groupement. // In a sound mixture, regular timing and spatial separation help a listener track a voice. Signal-to-noise ratio describes the physical mixture. Intelligibility also depends on masking and grouping cues.
+Pour des puissances de parole et de bruit de 4 et 1, estimez 10 log₁₀(Ps/Pb) en dB, à l’entier près. // For speech and noise powers of 4 and 1, estimate 10 log₁₀(Ps/Pn) in dB to the nearest integer.
+10 log₁₀(4) ≈ 6 dB
+On peut tester le groupement spatial à rapport signal/bruit constant. // Spatial grouping can be tested at constant signal-to-noise ratio.
+À rapport signal/bruit égal, deux scènes sont nécessairement aussi intelligibles. // Two scenes with the same signal-to-noise ratio must be equally intelligible.
+
+somatic-threshold 2
+Un seuil psychophysique correspond à un critère sur une courbe de réponses. Toucher, thermosensation et nociception mobilisent des voies partiellement distinctes. L’activité des nocicepteurs et l’expérience rapportée de douleur sont deux observations différentes. // A psychophysical threshold is a criterion on a response curve. Touch, thermosensation and nociception involve partly distinct pathways. Nociceptor activity and reported pain are different observations.
+Dans un test tactile à deux choix, la réussite passe de 65 % à 85 % entre 1 et 3 mm. Par interpolation linéaire, où atteint-elle 75 %, en mm ? // In a two-choice touch test, accuracy rises from 65% to 85% between 1 and 3 mm. Interpolate the 75% threshold in mm.
+1 + (75 − 65) × (3 − 1) / (85 − 65) = 2 mm
+La valeur dépend du critère choisi et de la courbe mesurée. // The value depends on the selected criterion and measured curve.
+Le seuil obtenu indique directement l’espacement des récepteurs. // This threshold directly measures receptor spacing.
+
+flavour 25
+La saveur d’un aliment associe goût, olfaction rétronasale et sensations orales. Comparer deux conditions chez les mêmes personnes limite la variabilité entre sujets. Le contrôle doit préserver texture et concentration. // Flavour combines taste, retronasal smell and oral sensations. Comparing conditions in the same people reduces between-person variation. The control should preserve texture and concentration.
+Sur 40 essais par condition, 30 arômes sont identifiés nez libre et 20 nez pincé. Quelle perte en points de pourcentage ? // Across 40 trials per condition, 30 aromas are identified with the nose open and 20 with it pinched. What is the loss in percentage points?
+100 × (30 − 20) / 40 = 25
+L’écart est compatible avec une contribution olfactive à cette identification. // The gap is consistent with an olfactory contribution to identification.
+L’écart mesure la proportion de récepteurs gustatifs inactifs. // The gap measures the proportion of inactive taste receptors.
+
+cue-fusion 2
+Sous une hypothèse de source commune et de bruits gaussiens indépendants, une estimation linéaire de variance minimale pondère chaque indice par l’inverse de sa variance. Une divergence manifeste entre les indices peut remettre en cause la source commune. // Under a common-source assumption with independent Gaussian noise, a minimum-variance linear estimate weights each cue by inverse variance. Large discrepancies can challenge the common-source assumption.
+Un flash indique 0°, un son 10°. Leurs variances valent 1 et 4 degrés carrés. Prédisez la position fusionnée en degrés. // A flash indicates 0° and a sound 10°. Their variances are 1 and 4 square degrees. Predict the fused location in degrees.
+0.8 × 0 + 0.2 × 10 = 2°
+Augmenter le bruit visuel déplace l’estimation vers le son. // Increasing visual noise shifts the estimate towards the sound.
+Augmenter le bruit visuel augmente le poids relatif de la vision. // Increasing visual noise increases the relative visual weight.
+
+@attention
+orienting 35
+Un indice valide annonce la position d’une cible. Pour isoler l’orientation de l’attention, on contrôle les saccades et on conserve les mêmes stimuli physiques dans les essais valides et invalides. Un contraste de temps combine facilitation et coût de réorientation. // A valid cue predicts target position. To isolate attentional orienting, monitor saccades and match physical stimuli on valid and invalid trials. A latency contrast combines facilitation and reorienting cost.
+La médiane vaut 280 ms après indice valide et 315 ms après indice invalide. Calculez le coût invalide moins valide. // Median latency is 280 ms after a valid cue and 315 ms after an invalid cue. Calculate invalid minus valid latency.
+315 − 280 = 35 ms
+Une condition neutre aide à séparer bénéfice et coût. // A neutral condition helps separate benefit from cost.
+Le contraste invalide-valide suffit à mesurer le bénéfice par rapport à un indice neutre. // The invalid–valid contrast alone measures benefit relative to a neutral cue.
+
+feature-search 12
+La pente du temps de recherche en fonction du nombre d’objets quantifie la sensibilité de la tâche à la charge visuelle. Une pente faible peut refléter un guidage efficace par une caractéristique distinctive. // The slope of search time against set size measures sensitivity to visual load. A shallow slope can reflect efficient guidance by a distinctive feature.
+Le temps moyen passe de 420 à 516 ms entre 8 et 16 objets. Estimez la pente en ms par objet. // Mean time rises from 420 to 516 ms between 8 and 16 objects. Estimate the slope in ms per object.
+(516 − 420) / (16 − 8) = 12
+Comparer des pentes demande de contrôler la difficulté perceptive des objets. // Comparing slopes requires controlling perceptual difficulty of items.
+Une pente positive démontre nécessairement un balayage strictement sériel. // A positive slope necessarily proves strictly serial scanning.
+
+vigilance 15
+La vigilance peut fluctuer au cours d’une tâche monotone. Pour distinguer un changement de sensibilité d’un changement de critère, suivre détections et fausses alarmes au fil du temps. // Vigilance can fluctuate during a monotonous task. Track both hits and false alarms over time to distinguish changes in sensitivity from changes in criterion.
+Sur 40 cibles en début puis en fin de tâche, les détections passent de 36 à 30. Calculez la baisse en points de pourcentage. // Out of 40 targets early and 40 late in the task, hits fall from 36 to 30. Calculate the decrease in percentage points.
+100 × (36 − 30) / 40 = 15
+Un seuil de réponse plus prudent peut aussi réduire les détections. // A more conservative response criterion can also reduce hits.
+Une baisse des détections suffit à établir une baisse de sensibilité. // Fewer hits alone establish lower sensitivity.
+
+dual-task 20
+Deux tâches simultanées peuvent interférer lors de la perception, du choix de réponse ou du mouvement. Le coût relatif doit préciser la tâche et le dénominateur de référence. // Concurrent tasks can interfere at perception, response selection or movement. A relative cost must specify the task and its reference denominator.
+Une réponse prend 500 ms seule et 600 ms en double tâche. Exprimez le surcoût en pourcentage de la durée seule. // A response takes 500 ms alone and 600 ms under dual task. Express the cost as a percentage of single-task time.
+100 × (600 − 500) / 500 = 20 %
+Faire varier le décalage entre stimuli aide à localiser temporellement l’interférence. // Varying the interval between stimuli helps locate interference in time.
+Le coût de 20 % prouve que les deux tâches utilisent exactement le même circuit. // A 20% cost proves that both tasks use exactly the same circuit.
+
+disengagement 24
+Un distracteur saillant peut attirer l’attention puis nécessiter un désengagement. Le coût observé dépend aussi des attentes et de la probabilité du distracteur. // A salient distractor can capture attention and require subsequent disengagement. The observed cost also depends on expectations and distractor probability.
+Dans des essais appariés, les coûts avec distracteur sont 12, 24 et 36 ms. Estimez leur moyenne. // In matched trials, distractor costs are 12, 24 and 36 ms. Estimate their mean.
+(12 + 24 + 36) / 3 = 24 ms
+Mesurer les premières saccades apporte un indice distinct du seul temps final. // Measuring first saccades adds evidence beyond final response time.
+La moyenne suffit à dater le moment du désengagement. // The mean alone identifies when disengagement occurred.
+
+@espace
+reference-frames 90
+Un angle égocentrique est mesuré par rapport à l’orientation du corps. Un angle allocentrique se rapporte à un repère stable de l’environnement. Une rotation du corps change la première coordonnée même si la cible reste fixe. // An egocentric bearing is measured relative to the body. An allocentric bearing uses a stable environmental frame. Turning the body changes the first coordinate even for a stationary target.
+Dans le sens horaire depuis le nord, votre cap est 30° et une cible est à 120°. Quel angle horaire vous sépare de la cible ? // Clockwise from north, your heading is 30° and a target is at 120°. What is its clockwise bearing relative to you?
+120 − 30 = 90°
+Un changement de cap suffit à modifier la direction égocentrique. // A heading change is sufficient to alter egocentric direction.
+La direction allocentrique d’une cible fixe varie avec le cap de l’observateur immobile. // The allocentric direction of a fixed target changes when a stationary observer turns.
+
+navigation 5
+Mémoriser une succession de virages et représenter les relations entre lieux permettent parfois le même trajet. Un départ inhabituel ou un raccourci inédit peut départager ces stratégies. // Memorising turns and representing relations between places can produce the same route. A novel start or shortcut can distinguish these strategies.
+Une destination est à 3 m à l’est et à 4 m au nord. Quelle longueur aurait le raccourci en ligne droite, en mètres ? // A goal is 3 m east and 4 m north. How long is the straight shortcut in metres?
+√(3² + 4²) = 5 m
+Tester un trajet nouveau est plus informatif que répéter le trajet appris. // A novel route is more informative than repeating the learned route.
+Réussir le trajet répété suffit à démontrer l’usage d’une carte relationnelle. // Repeating the learned route successfully proves use of a relational map.
+
+path-integration 3
+L’intégration du trajet accumule des déplacements à partir de signaux vestibulaires, proprioceptifs et moteurs. Pour des erreurs indépendantes centrées, les variances s’additionnent ; un biais constant, lui, s’accumule dans la moyenne. // Path integration accumulates displacement using vestibular, proprioceptive and motor cues. Independent zero-mean errors add in variance. A constant bias accumulates in the mean.
+Neuf segments présentent chacun une erreur projetée indépendante d’écart-type 1 m. Quel est l’écart-type final en mètres ? // Nine segments each have independent projected error with standard deviation 1 m. What is the final standard deviation in metres?
+√(9 × 1²) = 3 m
+Des erreurs corrélées changeraient cette prédiction. // Correlated errors would change this prediction.
+Neuf erreurs indépendantes imposent toujours un écart-type de 9 m. // Nine independent errors always imply a 9 m standard deviation.
+
+mental-rotation 4
+Dans un jugement de rotation mentale, le temps peut croître approximativement avec l’écart angulaire. L’ordonnée à l’origine inclut des opérations indépendantes de l’angle, comme encoder les figures et répondre. // Mental rotation time can grow approximately with angular disparity. The intercept includes operations independent of angle, such as encoding figures and responding.
+Des figures identiques à 30° et 90° donnent 620 et 860 ms. Calculez la pente en ms par degré. // Matching shapes at 30° and 90° yield 620 and 860 ms. Calculate the slope in ms per degree.
+(860 − 620) / (90 − 30) = 4 ms/°
+Une augmentation constante du temps moteur déplace l’ordonnée à l’origine. // A constant increase in motor time shifts the intercept.
+Une augmentation constante du temps moteur augmente la pente angulaire. // A constant increase in motor time increases angular slope.
+
+interval-timing 0.1
+Une variabilité scalaire des durées signifie que l’écart-type est proportionnel à la moyenne. Comparer les coefficients de variation teste cette propriété sur plusieurs intervalles. // Scalar timing variability means that standard deviation is proportional to mean duration. Comparing coefficients of variation tests this property across intervals.
+Des reproductions d’un intervalle ont une moyenne de 800 ms et un écart-type de 80 ms. Calculez le coefficient de variation, en fraction. // Reproduced intervals have mean 800 ms and standard deviation 80 ms. Compute the coefficient of variation as a fraction.
+80 / 800 = 0.1
+Sous variabilité scalaire, doubler la moyenne double aussi l’écart-type attendu. // Under scalar variability, doubling the mean also doubles expected standard deviation.
+Sous variabilité scalaire, la variance reste constante pour toutes les durées. // Under scalar variability, variance is constant across durations.
+
+@action
+motor-planning 2
+Choisir un mouvement parmi plusieurs possibilités demande de résoudre une incertitude avant de l’exécuter. Pour des options équiprobables, l’information à résoudre est log₂(N). Cette quantité concerne la sélection et non la force du geste. // Choosing among movements requires resolving uncertainty before execution. For equiprobable options the information to resolve is log₂(N). This concerns selection rather than movement force.
+Passer de 2 à 8 gestes équiprobables ajoute combien de bits d’incertitude ? // How many bits of uncertainty are added by increasing the number of equiprobable gestures from 2 to 8?
+log₂(8) − log₂(2) = 2 bits
+Garder amplitude et distance constantes aide à isoler le coût de sélection. // Holding amplitude and distance constant helps isolate selection cost.
+Tripler le nombre de bits impose de tripler la force musculaire. // Tripling the number of bits requires tripling muscle force.
+
+body-schema 3
+La position ressentie d’un membre peut être décalée de sa position réelle. Mesurer l’erreur signée estime le biais ; la dispersion entre essais mesure une autre propriété, la précision. // Felt limb position can differ from actual position. Signed error estimates bias, while dispersion across trials measures precision.
+Des erreurs de localisation sans vision sont +1°, +3° et +5°. Calculez le biais signé moyen en degrés. // Localisation errors without vision are +1°, +3° and +5°. Compute mean signed bias in degrees.
+(1 + 3 + 5) / 3 = +3°
+Une moyenne proche de zéro peut coexister avec de fortes erreurs individuelles. // A near-zero mean can coexist with large individual errors.
+Un biais moyen nul implique que chaque localisation est exacte. // Zero mean bias implies every localisation is accurate.
+
+motor-sequence 50
+Dans une séquence apprise, la préparation peut se regrouper en unités. Un allongement local de l’intervalle entre gestes peut signaler une frontière de groupe ; il faut contrôler la difficulté mécanique de la transition. // In a learned sequence, preparation can cluster into chunks. A longer interval may mark a chunk boundary, although mechanical transition difficulty must be controlled.
+La même transition dure 210 ms en frontière et 160 ms à l’intérieur. Calculez le surcoût en ms. // The same transition takes 210 ms at a boundary and 160 ms within a chunk. Compute the extra time in ms.
+210 − 160 = 50 ms
+Déplacer les frontières tout en gardant les gestes aide à tester le regroupement. // Moving boundaries while holding movements fixed helps test chunking.
+Une transition lente suffit à identifier une frontière cognitive. // One slow transition is sufficient to identify a cognitive boundary.
+
+motor-feedback 80
+Une correction en cours de geste dépend du délai de retour sensoriel. Pour estimer sa latence, aligner les trajectoires sur la perturbation et rechercher une déviation reproductible par rapport aux essais témoins. // An online movement correction depends on sensory feedback delay. Estimate latency by aligning trajectories to the perturbation and finding a reproducible deviation from controls.
+Le curseur dévie à t = 120 ms et la correction démarre à t = 200 ms. Quelle latence en ms ? // The cursor deviates at t = 120 ms and correction starts at t = 200 ms. What is the latency in ms?
+200 − 120 = 80 ms
+Le seuil de détection de la déviation influence la latence estimée. // The threshold for detecting deviation affects estimated latency.
+Une correction à t = 200 ms implique nécessairement 200 ms de traitement après perturbation. // A correction at t = 200 ms necessarily implies 200 ms of processing after perturbation.
+
+motor-adaptation 40
+La répétition d’une perturbation peut recalibrer une commande motrice. Un effet consécutif lors du retrait du retour visuel fournit une mesure du recalibrage qui persiste au-delà de la correction immédiate. // Repeated perturbation can recalibrate a motor command. An aftereffect when feedback is removed measures recalibration persisting beyond immediate correction.
+Après une rotation de 20°, l’erreur consécutive vaut 8° en valeur absolue. Quel pourcentage de la rotation cela représente-t-il ? // After a 20° rotation, absolute aftereffect magnitude is 8°. What percentage of the rotation is this?
+100 × 8 / 20 = 40 %
+Une compensation explicite peut coexister avec une adaptation implicite. // Explicit compensation can coexist with implicit adaptation.
+Le pourcentage calculé mesure une fraction anatomique du cervelet recruté. // The percentage measures the anatomical fraction of cerebellum recruited.

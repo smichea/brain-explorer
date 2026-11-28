@@ -1,0 +1,157 @@
+@controle
+goal-rule 0.75
+Une règle contextuelle change la correspondance entre stimulus et réponse. Les essais où deux règles prédisent des réponses opposées sont les plus informatifs pour détecter une perte de but. // A contextual rule changes the stimulus–response mapping. Trials where competing rules prescribe opposite responses are most informative about goal neglect.
+Sur 20 essais de conflit, 15 réponses suivent la règle actuelle. Estimez P(règle actuelle | conflit). // On 20 conflict trials, 15 responses follow the current rule. Estimate P(current rule | conflict).
+15 / 20 = 0.75
+Sur un essai où les règles coïncident, une réponse correcte révèle peu la règle retenue. // When rules agree, a correct response reveals little about which rule was held.
+Toute réponse correcte identifie sans ambiguïté la règle maintenue. // Every correct response unambiguously identifies the maintained rule.
+
+response-inhibition 200
+Dans un modèle de course, une réponse préparée peut être arrêtée si le processus stop finit avant le processus go. Sous indépendance et avec une probabilité de réponse sur stop de 0,5, la médiane go fournit le quantile pertinent pour estimer la latence stop. // In a race model a prepared response is cancelled when stopping finishes before going. Under independence and a 0.5 stop-trial response probability, median go time is the relevant quantile for estimating stop latency.
+La médiane go est 450 ms et le délai du signal stop est fixe à 250 ms. Estimez la latence stop en ms. // Median go time is 450 ms and stop-signal delay is fixed at 250 ms. Estimate stop latency in ms.
+450 − 250 = 200 ms
+Un ralentissement stratégique du go peut changer le taux d’arrêts réussis. // Strategic slowing of go responses can change stopping success.
+Le taux d’arrêts réussis mesure la latence stop indépendamment du go. // Stopping success measures stop latency independently of going.
+
+switching 35
+Le coût de changement compare les essais alternés et répétés au sein de blocs mixtes. Le coût de mélange compare les répétitions en bloc mixte aux essais d’un bloc pur. Ces contrastes visent des sources différentes de difficulté. // Switch cost compares switch and repeat trials within mixed blocks. Mixing cost compares mixed-block repeats with pure-block trials. The contrasts address different sources of difficulty.
+Les moyennes sont 400 ms en bloc pur, 425 ms en répétition mixte et 460 ms en alternance. Calculez le coût de changement. // Means are 400 ms in pure blocks, 425 ms for mixed repeats and 460 ms for switches. Compute switch cost.
+460 − 425 = 35 ms
+Le coût de mélange de cet exemple vaut 25 ms. // Mixing cost here is 25 ms.
+Le coût de changement se calcule en soustrayant systématiquement le bloc pur. // Switch cost is always computed by subtracting pure-block time.
+
+planning 2
+Une planification hiérarchique décompose un but en sous-buts. Pour évaluer l’efficacité d’un plan, on peut comparer le coût du chemin choisi au coût minimal sur le même graphe et avec les mêmes contraintes. // Hierarchical planning decomposes a goal into subgoals. Plan efficiency can be assessed by comparing chosen path cost with minimum cost on the same graph under the same constraints.
+Le chemin choisi coûte 4 + 3 unités. Un chemin optimal coûte 2 + 3. Quel est le surcoût absolu ? // The chosen path costs 4 + 3 units. An optimal path costs 2 + 3. What is the absolute excess cost?
+(4 + 3) − (2 + 3) = 2
+Changer les coûts des arêtes peut changer le plan optimal même à graphe identique. // Changing edge costs can change the optimal plan on an identical graph.
+Le chemin comportant le moins d’arêtes minimise toujours la somme des coûts. // The fewest-edge path always minimises summed costs.
+
+error-monitoring 25
+Après une erreur, la réponse suivante est parfois ralentie. Pour isoler cet ajustement, comparer des séquences appariées en difficulté et examiner aussi l’exactitude de l’essai suivant. // A response following an error may be slower. Match sequence difficulty and examine next-trial accuracy to isolate an adjustment.
+Après appariement, les réponses suivant une erreur et un succès durent 485 et 460 ms. Quel ralentissement post-erreur en ms ? // After matching, responses after errors and successes take 485 and 460 ms. What is post-error slowing in ms?
+485 − 460 = 25 ms
+Un ralentissement peut refléter une réorientation sans améliorer l’exactitude. // Slowing may reflect reorientation without improved accuracy.
+Le ralentissement suffit à établir que l’ajustement est efficace. // Slowing alone establishes effective adjustment.
+
+@raisonnement
+deduction 1
+Une implication matérielle P ⇒ Q exclut exactement le cas P vrai et Q faux. Tester une règle exige donc de chercher des contre-exemples, y compris lorsque les observations compatibles sont fréquentes. // Material implication P ⇒ Q excludes exactly the case of true P and false Q. Testing a rule therefore requires seeking counterexamples, even when compatible observations are frequent.
+Dans une table de vérité à deux propositions binaires, combien des quatre lignes réfutent P ⇒ Q ? // In a truth table with two binary propositions, how many of the four rows refute P ⇒ Q?
+(P,Q) = (1,0) → 1
+Un cas Q vrai et P faux est compatible avec l’implication. // A true-Q, false-P case is compatible with the implication.
+Q vrai implique nécessairement P vrai dès que P ⇒ Q est vrai. // True Q necessarily implies true P whenever P ⇒ Q is true.
+
+causality 0.3
+Une association observationnelle peut refléter un facteur commun. Une intervention randomisée permet, sous les hypothèses du protocole, d’estimer l’effet de l’attribution d’un traitement sur une issue. // An observational association may reflect a common cause. Under the design assumptions, random assignment can estimate the effect of treatment assignment on an outcome.
+Dans deux groupes randomisés de 50 observations, une issue survient 35 fois sous A et 20 sous B. Estimez la différence de risque A − B. // In two randomised groups of 50, an outcome occurs 35 times with A and 20 with B. Estimate risk difference A − B.
+35/50 − 20/50 = 0.3
+La différence estimée conserve une incertitude d’échantillonnage. // The estimated difference retains sampling uncertainty.
+La randomisation garantit que la différence observée égale exactement l’effet dans la population. // Randomisation guarantees that the observed difference exactly equals the population effect.
+
+analogy 3
+Une analogie structurelle préserve des relations entre rôles même quand les objets changent. Une correspondance terme à terme doit être cohérente sur tous les liens du problème. // A structural analogy preserves relations among roles even when the objects change. A role mapping must be consistent across the links in the problem.
+Un triangle de trois rôles relie chaque paire une seule fois. Combien de relations non orientées faut-il vérifier après transfert ? // Three roles form a triangle with one link per pair. How many undirected relations must be checked after transfer?
+3 × 2 / 2 = 3
+Permuter les étiquettes tout en conservant les liens préserve la structure. // Permuting labels while preserving links preserves structure.
+Deux problèmes avec les mêmes noms d’objets ont nécessairement la même structure. // Two problems with identical object names necessarily have the same structure.
+
+problem-search 8
+Explorer les états d’un problème sans heuristique devient coûteux lorsque le facteur de branchement augmente. Une heuristique réduit la recherche si son signal est informatif ; elle peut aussi orienter vers une impasse. // Searching problem states without a heuristic grows costly as branching increases. An informative heuristic can reduce search, but it can also steer towards a dead end.
+Dans un arbre binaire complet, combien de feuilles y a-t-il exactement à profondeur 3, la racine étant à 0 ? // In a full binary tree, how many leaves lie exactly at depth 3 if the root is at 0?
+2³ = 8
+Huit compte les feuilles à cette profondeur, pas tous les états visités depuis la racine. // Eight counts leaves at that depth, rather than all states visited from the root.
+Un parcours exhaustif des trois niveaux visite seulement huit états en comptant la racine. // Exhausting all three levels visits only eight states including the root.
+
+counterfactual 4
+Un contrefactuel compare l’issue effective à celle d’une intervention dans un modèle explicite. Changer une variable exige de préciser quelles autres variables restent fixes et lesquelles sont recalculées. // A counterfactual compares an observed outcome with the outcome of an intervention in an explicit model. Specify which other variables remain fixed and which are recomputed.
+Dans le modèle Y = 2X + U, conservez U et faites passer X de 1 à 3. De combien varie Y ? // In model Y = 2X + U, hold U fixed and change X from 1 to 3. By how much does Y change?
+2 × (3 − 1) = 4
+L’interprétation repose sur la validité du modèle structurel choisi. // Interpretation relies on the chosen structural model.
+Toute régression avec une pente de deux suffit à justifier cette intervention. // Any regression with slope two suffices to justify this intervention.
+
+divergence 3
+Une tâche d’usages alternatifs distingue fluidité, flexibilité et originalité. Une personne peut produire de nombreuses variantes d’une même idée. Un codage indépendant des catégories rend le score de flexibilité vérifiable. // Alternative-uses tasks distinguish fluency, flexibility and originality. A person can generate many variants of one idea. Independent category coding makes flexibility scores checkable.
+Six idées appartiennent aux catégories A, A, B, C, B, A. Combien de catégories distinctes sont explorées ? // Six ideas belong to categories A, A, B, C, B, A. How many distinct categories were explored?
+{A,B,C} → 3
+La fluidité vaut six et la flexibilité vaut trois pour ce codage. // Under this coding fluency is six and flexibility is three.
+Le nombre de catégories suffit à mesurer la rareté de chaque idée. // Category count suffices to measure each idea’s rarity.
+
+@langage
+phoneme-boundary 25
+Un continuum acoustique peut produire une courbe sigmoïde de réponses phonémiques. La frontière de catégorie peut être estimée au point de réponses équiprobables ; sa pente décrit une autre propriété. // An acoustic continuum can produce a sigmoid phoneme-response curve. Estimate the category boundary at equal response probability. The slope describes a different property.
+La réponse B passe de 40 % à 60 % entre des délais de voisement de 20 et 30 ms. Estimez le seuil 50 % par interpolation. // B responses rise from 40% to 60% between voice-onset times of 20 and 30 ms. Interpolate the 50% boundary.
+20 + (50 − 40) × 10/20 = 25 ms
+Deux auditeurs peuvent partager la frontière et différer en pente. // Two listeners can share a boundary yet differ in slope.
+Une frontière commune garantit des courbes identiques sur tout le continuum. // A shared boundary guarantees identical curves across the continuum.
+
+morphology 25
+Le traitement d’un mot complexe peut bénéficier de la familiarité avec sa base ou ses affixes. Il faut dissocier parenté morphologique, ressemblance orthographique et relation sémantique. // Processing a complex word may benefit from familiarity with its stem or affixes. Separate morphological relatedness, orthographic overlap and semantic relatedness.
+À recouvrement orthographique apparié, les cibles prennent 540 ms avec amorce témoin et 515 avec une amorce morphologique. Calculez le gain en ms. // With matched spelling overlap, targets take 540 ms after control primes and 515 after morphological primes. Compute the benefit in ms.
+540 − 515 = 25 ms
+Apparier aussi la proximité sémantique réduit une explication concurrente. // Also matching semantic similarity weakens a competing explanation.
+L’appariement orthographique élimine automatiquement tout effet sémantique. // Matching orthography automatically eliminates semantic effects.
+
+syntax 2
+Une continuation peu probable transporte davantage d’information conditionnelle. La surprise −log₂ P(mot | contexte) aide à formuler des prédictions sur la lecture ; elle dépend du modèle de contexte choisi. // A low-probability continuation carries more conditional information. Surprisal −log₂ P(word | context) helps predict reading behaviour and depends on the context model.
+Quelle surprise en bits attribue-t-on à une continuation de probabilité 0,25 ? // How many bits of surprisal correspond to a continuation with probability 0.25?
+−log₂(0.25) = 2 bits
+Comparer des phrases avec les mêmes mots dans des contextes différents isole mieux le contexte. // Comparing the same words in different sentence contexts better isolates context.
+Une surprise élevée signifie nécessairement que la phrase est agrammaticale. // High surprisal necessarily means the sentence is ungrammatical.
+
+pragmatics 30
+Une inférence pragmatique dépend de ce que le locuteur pouvait savoir et dire. « Certains » peut suggérer « pas tous » quand une affirmation plus forte était disponible. Tester cette lecture exige de varier l’information partagée. // Pragmatic inference depends on what a speaker could know and say. “Some” may suggest “not all” when a stronger assertion was available. Test this reading by varying shared information.
+L’inférence « pas tous » est choisie dans 75 % des essais quand le locuteur voit tout et 45 % quand il voit peu. Écart en points ? // The “not all” inference is chosen on 75% of trials when the speaker sees everything and 45% when the speaker sees little. Difference in points?
+75 − 45 = 30
+Le contexte épistémique peut modifier l’interprétation d’une phrase identique. // Epistemic context can alter interpretation of an identical sentence.
+Le pourcentage observé transforme « pas tous » en conséquence logique de « certains ». // The observed percentage makes “not all” a logical consequence of “some”.
+
+signed-language 5
+Les langues signées et parlées permettent toutes deux des combinaisons lexicales et syntaxiques, mais leurs canaux sensorimoteurs diffèrent. Un contraste entre modalités doit contrôler expérience, complexité et qualité du signal. // Signed and spoken languages both support lexical and syntactic combinations, but use different sensorimotor channels. Cross-modal contrasts should control experience, complexity and signal quality.
+Le passage de phrases simples à complexes coûte 40 ms dans une modalité et 35 dans l’autre. Quelle est la différence de coûts en ms ? // Going from simple to complex sentences costs 40 ms in one modality and 35 in the other. What is the difference in costs in ms?
+40 − 35 = 5 ms
+L’incertitude autour de l’interaction compte pour comparer les modalités. // Uncertainty around the interaction matters when comparing modalities.
+Un écart observé de cinq millisecondes prouve une différence qualitative de grammaire. // An observed five-millisecond gap proves a qualitative difference in grammar.
+
+literacy 15
+Lire un mot familier et décoder un pseudomot mobilisent en partie des connaissances différentes. Apparier longueur et régularité permet d’étudier la contribution de la familiarité lexicale. // Reading a familiar word and decoding a pseudoword partly recruit different knowledge. Matching length and regularity helps study lexical familiarity.
+Sur deux listes de 40 items, on lit correctement 38 mots et 32 pseudomots. Quelle différence en points de pourcentage ? // Across two lists of 40 items, 38 words and 32 pseudowords are read correctly. What is the difference in percentage points?
+100 × (38 − 32) / 40 = 15
+Des pseudomots prononçables testent la généralisation des correspondances écriture-son. // Pronounceable pseudowords test generalisation of print–sound mappings.
+La réussite sur les mots appris garantit le décodage de toute suite nouvelle. // Success on learned words guarantees decoding of every new sequence.
+
+@social
+biological-motion 20
+Dans un affichage en points lumineux, les articulations en mouvement permettent de reconnaître une action. Brouiller leur position relative tout en conservant leurs trajectoires locales dissocie organisation globale et mouvement local. // In a point-light display moving joints can reveal an action. Scrambling their relative locations while preserving local trajectories separates global organisation from local motion.
+La reconnaissance passe de 80 % à 60 % après brouillage. Calculez le coût en points. // Recognition drops from 80% to 60% after scrambling. Compute the cost in points.
+80 − 60 = 20
+Un effet du brouillage est compatible avec l’usage de la configuration globale. // A scrambling effect is consistent with use of global configuration.
+Le coût démontre que les trajectoires locales ne transportent aucune information. // The cost proves local trajectories carry no information.
+
+joint-attention 30
+Le regard d’un partenaire peut orienter l’attention vers un objet commun. Comparer un regard avec un indice non social directionnel permet de tester quelle composante dépend de la situation sociale. // A partner’s gaze can orient attention towards a shared object. Comparison with a directional nonsocial cue tests which component depends on social context.
+Une cible alignée avec le regard est détectée en 350 ms contre 380 ms du côté opposé. Calculez le bénéfice de congruence. // A gaze-congruent target is detected in 350 ms versus 380 ms on the opposite side. Compute the congruence benefit.
+380 − 350 = 30 ms
+Une flèche appariée en prédictibilité constitue un contrôle directionnel utile. // An arrow matched in predictiveness is a useful directional control.
+Un effet du regard seul établit que le partenaire avait l’intention de communiquer. // A gaze effect alone establishes that the partner intended to communicate.
+
+mentalising 0.8
+Prendre la perspective d’autrui exige parfois de dissocier ce que l’on sait de ce que l’autre a observé. Une tâche de fausse croyance demande de prédire l’action à partir de l’information accessible à l’agent. // Taking another perspective can require separating one's knowledge from what another observed. A false-belief task asks for a prediction based on information available to the agent.
+Dans 10 histoires où un objet a été déplacé à l’insu de l’agent, 8 prédictions suivent sa croyance. Calculez la proportion. // In 10 stories an object is moved without the agent seeing. Eight predictions follow the agent’s belief. Compute the proportion.
+8 / 10 = 0.8
+Un contrôle de compréhension du récit aide à interpréter les erreurs. // A story-comprehension control helps interpret errors.
+Deux erreurs suffisent à attribuer une difficulté spécifique de mentalisation à la personne. // Two errors suffice to attribute a specific mentalising deficit to the person.
+
+empathy 2
+Estimer l’émotion d’autrui et partager son affect sont des dimensions distinctes. Une mesure d’exactitude empathique compare une estimation au rapport de la personne cible, qui possède lui-même une incertitude. // Estimating another’s emotion and sharing their affect are distinct dimensions. Empathic accuracy compares an estimate with the target’s report, itself an uncertain measure.
+Sur trois scènes, les écarts estimation moins rapport valent −3, +2, +1. Calculez l’erreur absolue moyenne. // Across three scenes estimate minus report equals −3, +2, +1. Compute mean absolute error.
+(3 + 2 + 1) / 3 = 2
+Une faible erreur informe sur l’accord, sans établir que les deux affects sont identiques. // Low error informs agreement without establishing identical felt affect.
+L’erreur signée moyenne et l’erreur absolue moyenne coïncident nécessairement. // Mean signed error necessarily equals mean absolute error.
+
+cooperation 2
+Un jeu de contribution peut opposer l’intérêt individuel immédiat et le bénéfice collectif. L’effet des normes peut être étudié en maintenant constants les gains monétaires et en manipulant l’information sociale. // A contribution game can pit immediate individual interest against collective benefit. Study norms by holding monetary payoffs fixed while manipulating social information.
+Un pot commun de 4 unités est doublé puis partagé entre 4 personnes. Combien chaque personne reçoit-elle du pot ? // A common pot of 4 units is doubled and shared among 4 people. How much does each receive from the pot?
+4 × 2 / 4 = 2
+Une contribution de 1 augmente ici le retour individuel de 0,5 unité avant déduction du coût. // A contribution of 1 increases individual return by 0.5 units before subtracting its cost.
+Doubler la cagnotte garantit à chaque contributeur deux fois sa mise personnelle. // Doubling the pot guarantees each contributor twice their personal contribution.

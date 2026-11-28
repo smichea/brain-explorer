@@ -139,3 +139,20 @@ export const readings = {
     'Two actions can have the same success frequency yet lead to outcomes of different value. Circuits linking cortex and the caudate contribute to choices guided by expected consequences. Lower the value of one outcome after learning, then offer the choice without immediate feedback. An adjustment on the first trial supports use of an outcome representation.']
   ]
 };
+
+// A lesson anchor for each functional relationship above, in the same pedagogical order.
+export const regionLessons = {
+  frontal: ['goal-rule','motor-planning'],
+  parietal: ['reference-frames','orienting','motor-feedback'],
+  temporal: ['phoneme-boundary','auditory-scene'],
+  occipital: ['contrast','feature-search'],
+  insula: ['interoception','valence-arousal'],
+  cingulate: ['error-monitoring','effort'],
+  hippocampus: ['episode-binding','navigation'],
+  amygdala: ['safety','conditioning'],
+  thalamus: ['contrast','orienting','arousal'],
+  caudate: ['reward-update','exploration'],
+  putamen: ['motor-sequence','habits'],
+  cerebellum: ['motor-adaptation','transfer'],
+  brainstem: ['arousal','orienting']
+};

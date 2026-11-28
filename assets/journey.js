@@ -61,6 +61,7 @@
   }
 
   function render() {
+    coursework.render(current);
     const visits = current.visits;
     const schedule = reviewQueue();
     const due = schedule.filter(item => item.due <= today());
@@ -127,12 +128,14 @@
   }
 
   async function visit(id) {
-    if (entries.has(id)) {
+    const domain = document.getElementById(id)?.dataset.domain || id;
+    if (entries.has(domain)) {
       const at = new Date().toISOString();
       current = await pathStorage.update(current.id, p => {
         const last = p.visits.at(-1);
-        if (last?.domain === id && day(last.at) === day(at)) return false;
-        p.visits.push({ domain: id, at });
+        const unit = coursework.visit(p,id,at);
+        if (last?.domain === domain && day(last.at) === day(at)) return Boolean(unit);
+        p.visits.push({ domain, at });
         return true;
       });
     }
@@ -142,7 +145,7 @@
 
   function parseBackup(text) {
     const data = JSON.parse(text);
-    if (data.format !== 'brain-explorer-path' || data.version !== 1) throw Error();
+    if (data.format !== 'brain-explorer-path' || ![1,2].includes(data.version)) throw Error();
     const { name, visits, reviews } = data.profile;
     if (typeof name !== 'string' || name.length > 60 || !Array.isArray(visits) || !Array.isArray(reviews)) throw Error();
     const cleanVisits = visits.map(({domain,at}) => {
@@ -158,7 +161,7 @@
       seen.add(key);
       return { domain, day: d, result };
     }).sort((a,b) => a.day.localeCompare(b.day));
-    return { name, visits: cleanVisits, reviews: cleanReviews };
+    return { name, visits: cleanVisits, reviews: cleanReviews, ...coursework.restore(data.profile) };
   }
 
   async function activate(id, fresh) {
@@ -186,8 +189,8 @@
   };
   $('export').onclick = () => run(async () => {
     await read(current.id);
-    const { name, visits, reviews } = current;
-    const backup = { format: 'brain-explorer-path', version: 1, profile: { name, visits, reviews } };
+    const { name, visits, reviews, units = {}, route = null } = current;
+    const backup = { format: 'brain-explorer-path', version: 2, profile: { name, visits, reviews, units, route } };
     const url = URL.createObjectURL(new Blob([JSON.stringify(backup)], { type: 'application/json' }));
     const a = anchor(url, '');
     a.download = 'brain-explorer-' + today() + '.json';
@@ -213,6 +216,10 @@
       $('message').textContent = t('Parcours restauré dans un nouveau profil.', 'Path restored in a new profile.');
     });
   };
+  coursework.bind(edit => run(async () => {
+    current = await pathStorage.update(current.id,p=>{ edit(p); return true; });
+    render();
+  }));
   const start = location.hash.slice(1);
   run(async () => {
     let tabProfile;

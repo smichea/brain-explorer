@@ -1,0 +1,157 @@
+@apprentissage
+habituation 60
+Une réponse peut décroître quand un signal sans conséquence se répète. Pour attribuer cette baisse à l’habituation, tester un signal nouveau et vérifier la récupération après un intervalle de repos. // A response can decline when an inconsequential signal repeats. To attribute the decline to habituation, test a novel signal and check recovery after rest.
+L’amplitude moyenne d’une réponse passe de 10 à 4 unités. Calculez la diminution relative en pourcentage. // Mean response amplitude falls from 10 to 4 units. Calculate the relative decrease as a percentage.
+100 × (10 − 4) / 10 = 60 %
+Une réponse préservée à un nouveau signal affaiblit l’explication par une fatigue générale. // Preserved responding to a new signal weakens a general fatigue account.
+La diminution à elle seule exclut une adaptation des récepteurs. // The decrease alone excludes receptor adaptation.
+
+conditioning 0.5
+Un signal peut prédire une conséquence même quand toute action est sans effet. Dans le conditionnement instrumental, la conséquence dépend de l’action. La contingence se quantifie en comparant deux probabilités conditionnelles. // A cue can predict an outcome even if actions have no effect. In instrumental conditioning the outcome depends on the action. Contingency is quantified by comparing conditional probabilities.
+P(récompense | action) vaut 0,8 et P(récompense | absence d’action) vaut 0,3. Calculez leur différence. // Reward probability is 0.8 given action and 0.3 without action. Calculate the difference.
+0.8 − 0.3 = 0.5
+Présenter autant de récompenses indépendamment de l’action contrôle leur fréquence. // Delivering equally many rewards independently of action controls reward frequency.
+La seule fréquence des récompenses détermine la contingence action-résultat. // Reward frequency alone determines action–outcome contingency.
+
+reward-update 0.52
+Une règle delta ajuste une valeur par une fraction de l’écart entre résultat et attente. Un grand taux d’apprentissage privilégie l’expérience récente ; des choix très variables peuvent aussi masquer des valeurs déjà apprises. // A delta rule updates value by a fraction of the difference between outcome and expectation. A high learning rate prioritises recent experience. Variable choices can also obscure learned values.
+Appliquez V′ = V + α(r − V) avec V = 0,4, r = 1 et α = 0,2. // Apply V′ = V + α(r − V) with V = 0.4, r = 1 and α = 0.2.
+0.4 + 0.2 × (1 − 0.4) = 0.52
+Après inversion des récompenses, un grand α accélère la mise à jour des valeurs. // After reward reversal, a high α speeds value updates.
+La valeur actualisée égale toujours le dernier résultat reçu. // Updated value always equals the last outcome.
+
+transition-learning 0.75
+Une suite peut avoir des fréquences marginales identiques et des transitions très différentes. L’apprentissage statistique peut exploiter ces transitions pour segmenter des séquences continues. // Sequences can share marginal frequencies but have different transitions. Statistical learning can exploit transitions to segment continuous sequences.
+Dans un flux, A apparaît 40 fois avec un symbole suivant et précède B 30 fois. Estimez P(B | A). // A occurs 40 times with a following symbol and precedes B 30 times. Estimate P(B | A).
+30 / 40 = 0.75
+Mélanger les symboles en conservant leurs fréquences teste le rôle des transitions. // Shuffling symbols while preserving counts tests the contribution of transitions.
+Conserver les fréquences individuelles conserve toutes les probabilités de transition. // Preserving symbol counts preserves all transition probabilities.
+
+habits 30
+Un geste très pratiqué peut devenir moins sensible à la valeur actuelle du résultat. Un test de dévaluation compare les choix après modification de cette valeur, avant tout nouveau retour sur les choix. // A well-practised action can become less sensitive to current outcome value. A devaluation test compares choices after changing that value, before new choice feedback.
+L’action associée à un résultat dévalué passe de 70 à 40 choix sur 100. Quelle baisse en points de pourcentage ? // Choices of the action associated with a devalued outcome drop from 70 to 40 out of 100. What is the drop in percentage points?
+70 − 40 = 30
+La sensibilité à la dévaluation soutient une contribution dirigée vers un but. // Sensitivity to devaluation supports a goal-directed contribution.
+Une action fréquente est nécessairement insensible à la valeur de son résultat. // A frequent action must be insensitive to outcome value.
+
+transfer 50
+Le transfert est le gain sur une tâche nouvelle après entraînement. Un groupe témoin actif aide à soustraire les gains dus à la familiarité avec le test. La généralisation peut varier selon la distance au contexte entraîné. // Transfer is improvement on a new task following training. An active control helps subtract test familiarity. Generalisation can vary with distance from the trained context.
+Le gain net est de 12 points sur la tâche entraînée et 6 sur une nouvelle tâche. Calculez le ratio de transfert en pourcentage. // Net improvement is 12 points on the trained task and 6 on a novel task. Compute percentage transfer.
+100 × 6 / 12 = 50 %
+Le ratio dépend des échelles et de la difficulté des deux tâches. // The ratio depends on the scales and difficulty of the two tasks.
+Le ratio obtenu s’applique automatiquement à toute nouvelle tâche. // The ratio automatically applies to any novel task.
+
+@memoire
+episode-binding 60
+Une trace épisodique lie éléments, lieu et moment. Reconnaître un objet familier peut réussir malgré une attribution erronée de son contexte. On peut donc tester séparément reconnaissance et association. // Episodic recollection binds items, place and time. A familiar object may be recognised despite incorrect context attribution. Recognition and binding can therefore be tested separately.
+Parmi 25 objets reconnus, 15 sont replacés dans la bonne scène. Calculez le pourcentage de contextes corrects parmi les objets reconnus. // Of 25 recognised objects, 15 are placed in the correct scene. Calculate context accuracy among recognised items.
+100 × 15 / 25 = 60 %
+Le dénominateur est le nombre d’objets reconnus. // The denominator is the number of recognised items.
+Le résultat estime directement la proportion de tous les épisodes vécus dont on se souvient. // This result directly estimates the proportion of all lived episodes remembered.
+
+semantic-memory 40
+Des connaissances conceptuelles peuvent faciliter le traitement de mots apparentés. Pour interpréter un amorçage sémantique, on apparie fréquence, longueur et exigences de réponse des cibles. // Conceptual knowledge can facilitate processing of related words. To interpret semantic priming, match target frequency, length and response requirements.
+Les mêmes mots cibles sont lus en 520 ms après une amorce non liée et 480 ms après une amorce liée. Calculez la facilitation en ms. // The same targets are read in 520 ms after unrelated primes and 480 ms after related primes. Compute facilitation in ms.
+520 − 480 = 40 ms
+Contrebalancer les cibles entre listes limite un effet du choix des mots. // Counterbalancing targets across lists limits item-selection effects.
+Une facilitation impose que chaque amorce ait été reconnue consciemment. // Facilitation requires conscious recognition of every prime.
+
+consolidation 10
+Le rappel différé dépend de l’encodage initial, des expériences intervenantes et de la récupération. Comparer les changements entre deux groupes demande de tenir compte de leur performance initiale et de l’heure du test. // Delayed recall depends on initial encoding, intervening experiences and retrieval. Comparing change across groups requires attention to baseline performance and test time.
+Deux groupes réussissent initialement 80 %. Au test différé, ils réussissent 70 et 60 %. De combien de points la perte du second groupe dépasse-t-elle celle du premier ? // Two groups start at 80%. At delay they score 70% and 60%. By how many percentage points does loss in the second exceed loss in the first?
+(80 − 60) − (80 − 70) = 10
+Une différence de vigilance au test différé reste une explication possible. // A vigilance difference at delayed test remains a possible explanation.
+L’égalité initiale élimine tous les effets liés au moment de récupération. // Equal baselines eliminate all effects of retrieval timing.
+
+source-memory 0.6
+Dans une reconnaissance ancien-nouveau, les réponses « ancien » sur des leurres mesurent les fausses alarmes. La discrimination corrigée H − F fournit un indice descriptif ; elle diffère de d′ et de la mémoire de source. // In old–new recognition, “old” responses to lures measure false alarms. Corrected discrimination H − F is a descriptive index distinct from d′ and from source memory.
+Un participant reconnaît 16 anciens sur 20 et accepte 4 leurres sur 20. Calculez H − F en fraction. // A participant recognises 16 of 20 old items and accepts 4 of 20 lures. Compute H − F as a fraction.
+16/20 − 4/20 = 0.6
+Pour mesurer la source, il faut aussi demander dans quel contexte figurait l’élément. // Source memory requires asking in which context the item occurred.
+Soustraire les fausses alarmes identifie automatiquement le contexte d’encodage. // Subtracting false alarms automatically identifies encoding context.
+
+interference 40
+Le réapprentissage peut être plus rapide que l’apprentissage initial même en l’absence de rappel spontané. L’économie mesure une réduction relative de travail pour retrouver le même critère. Une liste concurrente peut modifier cette économie. // Relearning can be faster than original learning even without spontaneous recall. Savings measure the relative reduction in work to reach the same criterion. A competing list can alter savings.
+Une liste demande 20 répétitions à l’apprentissage puis 12 au réapprentissage. Calculez l’économie en pourcentage. // A list requires 20 repetitions initially and 12 on relearning. Calculate percentage savings.
+100 × (20 − 12) / 20 = 40 %
+Il faut conserver le même critère de réussite dans les deux phases. // Both phases require the same success criterion.
+Une économie de 40 % signifie que 40 % des mots sont rappelés spontanément. // Savings of 40% mean that 40% of words are spontaneously recalled.
+
+prospective-memory 0.7
+Se souvenir d’agir plus tard demande à la fois de détecter l’occasion et de récupérer l’intention. Une tâche continue permet de mesurer le coût du maintien de cette intention sur l’activité courante. // Remembering to act later requires detecting the opportunity and retrieving the intention. An ongoing task can measure the cost of maintaining that intention.
+Sur 20 occasions, l’indice est détecté 16 fois et l’action correcte suit 14 fois. Quelle proportion de toutes les occasions aboutit ? // Across 20 opportunities the cue is detected 16 times and the correct action follows 14 times. What fraction of all opportunities succeeds?
+14 / 20 = 0.7
+14/16 estime une probabilité conditionnelle différente de 14/20. // 14/16 estimates a different conditional probability from 14/20.
+La probabilité de détecter l’indice suffit à prédire exactement la réussite. // Cue detection probability alone determines success exactly.
+
+@travail
+verbal-rehearsal 2
+La répétition articulatoire peut aider à maintenir une série verbale. Une tâche de suppression articulatoire occupe ce processus et ajoute aussi une charge motrice ; un contrôle approprié aide à distinguer ces effets. // Articulatory rehearsal can help maintain a verbal sequence. Articulatory suppression occupies this process and also adds motor load. A matched control helps separate the effects.
+L’empan médian passe de 7 chiffres en silence à 5 en répétant une syllabe. Calculez le coût en chiffres. // Median span falls from 7 digits in silence to 5 while repeating a syllable. Compute the cost in digits.
+7 − 5 = 2
+Comparer avec une tâche motrice non verbale affine l’interprétation. // Comparison with a nonverbal motor task refines interpretation.
+Chaque chiffre perdu correspond nécessairement à une seconde de stockage. // Each lost digit necessarily corresponds to one second of storage.
+
+spatial-maintenance 5
+Pour une position mémorisée, l’erreur de rappel possède une direction et une amplitude. Une moyenne vectorielle proche de zéro peut masquer une forte dispersion des points rappelés. // Recall error for a remembered location has a direction and magnitude. A near-zero vector mean can conceal widely dispersed responses.
+La cible était en (1,2) et la réponse en (4,6). Calculez l’erreur euclidienne dans les unités du plan. // The target was at (1,2) and the response at (4,6). Calculate Euclidean error in plane units.
+√((4 − 1)² + (6 − 2)²) = 5
+Comparer les dispersions à délai constant renseigne sur la précision spatiale. // Comparing dispersion at matched delay informs spatial precision.
+Annuler les erreurs signées sur les deux axes garantit un rappel précis à chaque essai. // Cancelling signed errors on both axes guarantees precise recall on every trial.
+
+updating 3
+Une fenêtre glissante conserve les k derniers éléments et élimine le plus ancien à chaque arrivée. Cette opération distingue la mise à jour du simple maintien d’une liste fixe. // A sliding window keeps the last k items and evicts the oldest at each arrival. This distinguishes updating from simply maintaining a fixed list.
+Le flux est 2, 7, 4, 9, 3. Parmi les trois derniers éléments, combien sont supérieurs à 2 ? // The stream is 2, 7, 4, 9, 3. How many of the last three items exceed 2?
+[4, 9, 3] → 3
+Répondre à partir de tous les éléments du flux introduirait des intrusions. // Responding from the entire stream would introduce intrusions.
+Maintenir les trois premiers éléments produit toujours la même fenêtre finale. // Maintaining the first three items always yields the same final window.
+
+binding 20
+Une erreur de liaison associe des traits réellement présentés au mauvais objet, par exemple la couleur du voisin à la position cible. La distinguer d’une réponse aléatoire exige de connaître les autres objets de l’essai. // A binding error assigns presented features to the wrong object, such as a neighbour’s colour to the target location. Distinguishing swaps from random reports requires knowing the other items on each trial.
+Sur 50 essais, 10 réponses reproduisent exactement la couleur d’un autre objet. Calculez leur fréquence en pourcentage. // In 50 trials, 10 responses exactly reproduce another item's colour. Calculate their percentage frequency.
+100 × 10 / 50 = 20 %
+Des réponses au hasard peuvent contribuer à cette fréquence si la palette est petite. // Guessing can contribute to this frequency when the palette is small.
+Chaque correspondance prouve individuellement une erreur de liaison. // Every match individually proves a binding error.
+
+precision 2
+Pour de petites erreurs angulaires autour d’une cible, l’erreur quadratique moyenne pénalise les grands écarts. Sur une roue entière, il faut d’abord ramener les différences à la distance angulaire signée la plus courte. // For small angular errors around a target, root mean square error penalises large deviations. On a full wheel, first wrap differences to the shortest signed angular distance.
+Trois erreurs sont −2°, 2° et 2°. Calculez la racine de la moyenne des carrés, en degrés. // Three errors are −2°, 2° and 2°. Compute their root mean square in degrees.
+√((4 + 4 + 4) / 3) = 2°
+Cette mesure conserve une pénalité même si des erreurs signées s’annulent. // This measure retains a penalty when signed errors cancel.
+Il faut moyenner les erreurs signées avant de les mettre au carré pour calculer la RMSE. // RMSE requires averaging signed errors before squaring.
+
+@concepts
+prototype 4
+Un modèle de prototype représente une catégorie par un centre, tandis qu’un modèle à exemplaires conserve plusieurs observations. Les deux peuvent diverger près d’un sous-groupe atypique. // A prototype model represents a category by a centre. An exemplar model retains several observations. They can diverge near an atypical subgroup.
+Sur un axe normalisé, les exemplaires sont en 1, 3 et 8. Calculez la position du prototype moyen. // On a normalised axis, exemplars lie at 1, 3 and 8. Compute the mean prototype position.
+(1 + 3 + 8) / 3 = 4
+Un nouvel objet en 8 coïncide avec un exemplaire tout en étant éloigné du prototype. // A new item at 8 matches an exemplar while remaining distant from the prototype.
+Le prototype moyen doit toujours être l’un des exemplaires observés. // The mean prototype must always equal one observed exemplar.
+
+semantic-space 0.8
+Dans un espace sémantique vectoriel, le cosinus compare des directions. Le résultat dépend du corpus et du codage des traits. Une similarité élevée ne garantit pas la synonymie. // In a semantic vector space, cosine compares directions. Results depend on the corpus and feature coding. High similarity does not guarantee synonymy.
+Calculez le cosinus entre (1,0) et (4,3). // Calculate cosine similarity between (1,0) and (4,3).
+4 / (1 × 5) = 0.8
+Multiplier un vecteur par un scalaire positif préserve le cosinus. // Multiplying a vector by a positive scalar preserves cosine.
+Doubler la norme d’un vecteur double automatiquement la similarité cosinus. // Doubling vector norm automatically doubles cosine similarity.
+
+relational-schema 2
+Un schéma relationnel organise les liens entre éléments. Une inférence transitive peut être testée sur des paires jamais présentées ensemble ; il faut séparer cette capacité de la mémorisation de paires isolées. // A relational schema organises links between items. Transitive inference can be tested on pairs never presented together, separating it from memory for isolated pairs.
+Pour établir A > C à partir de A > B et B > C, combien de relations apprises parcourt-on ? // To establish A > C from A > B and B > C, how many learned relations are traversed?
+A → B → C = 2
+Tester A contre C sans entraînement direct évalue le transfert relationnel. // Testing A against C without direct training assesses relational transfer.
+Réussir A contre B suffit à démontrer l’inférence A contre C. // Success on A versus B alone establishes inference for A versus C.
+
+composition 6
+Une règle compositionnelle permet de combiner des unités déjà connues pour traiter une combinaison nouvelle. Tester une combinaison tenue à l’écart distingue systématicité et simple mémorisation du catalogue. // A compositional rule combines familiar units to handle novel combinations. Holding a combination out helps distinguish systematicity from memorising a catalogue.
+Une grammaire combine librement 3 couleurs et 2 formes. Combien de combinaisons distinctes prédit-elle ? // A grammar freely combines 3 colours with 2 shapes. How many distinct combinations does it predict?
+3 × 2 = 6
+Réserver une combinaison tout en montrant chacun de ses traits teste la composition. // Holding out one combination while showing both of its features tests composition.
+Tester uniquement les combinaisons apprises isole la généralisation compositionnelle. // Testing only trained combinations isolates compositional generalisation.
+
+magnitude 0.2
+Dans un régime de Weber, le seuil différentiel est approximativement proportionnel à la magnitude de référence. Pour la numérosité, contrôler surface totale et densité aide à isoler l’indice numérique. // In a Weber regime, the difference threshold is approximately proportional to reference magnitude. In numerosity tasks, controlling total area and density helps isolate number.
+À une référence de 40 points correspond un seuil différentiel de 8 points. Calculez la fraction de Weber. // At a reference of 40 dots the difference threshold is 8 dots. Compute the Weber fraction.
+8 / 40 = 0.2
+À fraction constante, une référence de 80 prédit un seuil de 16 points. // At constant fraction a reference of 80 predicts a 16-dot threshold.
+Une fraction constante implique le même seuil absolu à toutes les références. // A constant fraction implies the same absolute threshold at every reference.

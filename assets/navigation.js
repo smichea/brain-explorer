@@ -6,7 +6,7 @@ let opener;
 
 function showLocation() {
   const entry = document.getElementById(location.hash.slice(1));
-  if (!entry?.matches('.entry, .part-entry')) {
+  if (!entry?.matches('.entry, .part-entry, .unit-entry, .route-entry')) {
     if (dialog.open) dialog.close();
     return;
   }
@@ -15,8 +15,9 @@ function showLocation() {
   const title = article.querySelector('h2');
   title.id = 'sheet-title';
   sheet.replaceChildren(article);
-  const fromBrain = entry.classList.contains('part-entry');
-  opener = document.querySelector(`${fromBrain ? '.part-row a' : '.node'}[href="#${entry.id}"]`);
+  const links = [...document.querySelectorAll(`main a[href="#${entry.id}"]`)];
+  opener = links.find(a => a.checkVisibility()) || (entry.dataset.domain
+    ? document.querySelector(`.node[href="#${entry.dataset.domain}"]`) : links[0]);
   if (!dialog.open) {
     dialog.showModal();
   }
@@ -30,7 +31,7 @@ expand.addEventListener('change', () => {
   for (const list of document.querySelectorAll('.leaves')) list.hidden = !expand.checked;
 });
 function closeEntry() {
-  history.replaceState(null, '', opener?.closest('.part-row') ? '#cerveau-3d' : '#carte');
+  history.replaceState(null, '', opener?.closest('.part-row') ? '#cerveau-3d' : opener?.closest('#programme') ? '#programme' : '#carte');
   dialog.close();
   opener?.focus();
 }

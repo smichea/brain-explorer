@@ -1,0 +1,88 @@
+import { readFile } from 'node:fs/promises';
+import { domains, families, science } from '../content/atlas.mjs';
+import { parts, regionLessons } from '../content/anatomy.mjs';
+import { missions, routes } from '../content/missions.mjs';
+
+const lessons = new Map();
+for (const { id } of families) {
+  const text = await readFile(new URL('../content/lessons/' + id + '.txt', import.meta.url), 'utf8');
+  let group;
+  for (const block of text.trim().split(/\n\s*\n/)) {
+    const lines = block.split('\n');
+    if (lines[0].startsWith('@')) {
+      group = lines.shift().slice(1);
+      if (lessons.has(group) || !domains.some(d => d.id === group && d.family === id)) throw Error('Invalid domain ' + group);
+      lessons.set(group, []);
+    }
+    const [header, paragraph, practice, solution, good, other] = lines;
+    const [key, result] = header.split(' ');
+    if (lines.length !== 6 || !/^[a-z-]+$/.test(key) || !Number.isFinite(Number(result))) throw Error('Malformed lesson ' + key);
+    const bilingual = line => {
+      const pair = line.split(' // ');
+      if (pair.length !== 2 || pair.some(s=>!s.trim())) throw Error('Incomplete translation: ' + key);
+      return pair;
+    };
+    lessons.get(group).push({ id:key, domain:group, teaching:bilingual(paragraph), task:bilingual(practice),
+      solution, answer:Number(result), correct:bilingual(good), distractor:bilingual(other) });
+  }
+}
+const units = [...lessons.values()].flat().concat(missions);
+if (new Set(units.map(u=>u.id)).size !== units.length) throw Error('Duplicate learning unit');
+for (const domain of domains) if (lessons.get(domain.id)?.length !== domain.topics.length) throw Error('Coverage: ' + domain.id);
+for (const route of routes) if (route.steps.some(id=>!units.some(u=>u.id===id))) throw Error('Invalid route: ' + route.id);
+
+export function curriculum(en, localized, esc) {
+  const i = Number(en);
+  const t = (fr,eng) => en ? eng : fr;
+  const catalog = new Map();
+  const domainLinks = new Map();
+  const titles = new Map(localized.map(d=>[d.id,d.title]));
+  const linkTo = id => `<a href="#unit-${id}">${esc(catalog.get(id).name)}</a>`;
+  for (const d of localized) {
+    lessons.get(d.id).forEach((u,n) => catalog.set(u.id, {...u, name:d.topics[n]}));
+    domainLinks.set(d.id, lessons.get(d.id).map(u=>linkTo(u.id)));
+  }
+  for (const m of missions) catalog.set(m.id, {...m,name:m.title[i]});
+  const routeLinks = routes.map(r=>`<li><a href="#route-${r.id}">${esc(r.title[i])}</a><p>${esc(r.blurb[i])}</p></li>`).join('');
+  function unit(u) {
+    const labs={stroop:'stroop',ebbinghaus:'recall',shepard:'rotation','mental-rotation':'rotation','cue-fusion':'fusion','reward-update':'reward'};
+    const options = [
+      ['supported',u.correct[i]], ['unsupported',u.distractor[i]]
+    ];
+    if ([...u.id].reduce((n,c)=>n+c.charCodeAt(0),0)%2) options.reverse();
+    const anatomy = parts.flatMap(part => {
+      const rank = regionLessons[part.id].indexOf(u.id);
+      if (rank < 0) return [];
+      const side = part.id === 'brainstem' ? '' : '-L';
+      return [`<li><a href="#anatomy-${part.id}${side}">${esc(part.name[i])}</a> · ${esc(part.links[rank][i+1])}</li>`];
+    });
+    const bridge = localized.find(d => d.id === u.domain).bridge;
+    const sibling = lessons.get(u.domain);
+    const idx = sibling.findIndex(item=>item.id===u.id);
+    const next = idx >= 0 ? sibling[idx+1] : null;
+    return `<article id="unit-${u.id}" class="unit-entry" data-domain="${u.domain}" data-answer="${u.answer}">
+      <p class="kicker">${u.year ? u.year + ' · ' + t('Enquête historique','Historical investigation') : esc(titles.get(u.domain))}</p><h2 tabindex="-1">${esc(u.name)}</h2>
+      <p>${esc(u.teaching[i])}</p>${u.source ? `<p><a href="${u.source[1]}">${esc(u.source[0])}</a></p>` : ''}
+      ${labs[u.id] ? `<div class="lab" data-lab="${labs[u.id]}"></div>` : ''}
+      <h3>${t('Activité pratique','Practical activity')}</h3><p>${t('Données simulées.','Simulated data.')} ${esc(u.task[i])}</p>
+      <form data-exercise="activity"><label>${t('Votre résultat','Your result')} <input inputmode="decimal" name="result" required autocomplete="off"></label>
+      <button>${t('Vérifier','Check result')}</button><output></output><p class="correction" hidden>${esc(u.solution)}</p></form>
+      <h3>Quiz</h3><form data-exercise="quiz"><fieldset><legend>${t('Quelle interprétation est justifiée ?','Which interpretation is justified?')}</legend>
+      ${options.map(([key,s])=>`<label><input type="radio" name="choice" value="${key}" required> ${esc(s)}</label>`).join('')}</fieldset>
+      <button>${t('Vérifier la réponse','Check answer')}</button><output></output><p class="correction" hidden>${esc(u.correct[i])}</p></form>
+      ${anatomy.length ? `<h3>${t('Structures impliquées','Contributing structures')}</h3><ul>${anatomy.join('')}</ul>` : ''}
+      <p>${t('Rappel dans Science Explorer','Background in Science Explorer')} · <a href="${science}lesson/${bridge[1]}">${esc(bridge[0])}</a></p>
+      <p class="unit-links"><a href="#${u.domain}">${esc(titles.get(u.domain))}</a>${next ? ' · '+t('Ensuite','Next')+' · '+linkTo(next.id) : ''}</p>
+      <p data-route-next></p></article>`;
+  }
+  const routeViews = routes.map(r=>`<article id="route-${r.id}" class="route-entry"><p class="kicker">${t('Parcours conseillé','Suggested learning path')}</p>
+    <h2 tabindex="-1">${esc(r.title[i])}</h2><p>${esc(r.blurb[i])}</p>
+    <ol>${r.steps.map(id=>`<li>${linkTo(id)} <span data-unit-state="unit-${id}"></span></li>`).join('')}</ol>
+    <button data-follow="route-${r.id}">${t('Suivre ce parcours','Follow this path')}</button><p data-route-next></p></article>`).join('');
+  const section = `<section id="programme" class="wrap programme"><h2>${t('Parcours et enquêtes','Learning paths and investigations')}</h2>
+    <p>${t('Choisissez un itinéraire ou ouvrez une leçon depuis les sous-domaines de la carte.','Choose a route or open a lesson from the subdomains on the map.')}</p>
+    <div class="learning-grid"><div><h3>${t('Parcours conseillés','Suggested paths')}</h3><ul>${routeLinks}</ul></div>
+    <div><h3>${t('Enquêtes historiques','Historical investigations')}</h3><ul>${missions.map(m=>`<li>${m.year} · ${linkTo(m.id)}</li>`).join('')}</ul></div></div>
+    <div hidden id="unit-library">${[...catalog.values()].map(unit).join('')}${routeViews}</div></section>`;
+  return { domainLinks, section, catalog };
+}

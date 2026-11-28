@@ -4,7 +4,15 @@
 
 Atlas bilingue du cerveau humain pour les personnes ayant un niveau master en mathématiques, en physique ou en chimie. Comme dans Science Explorer, on choisit un domaine puis on suit les liens selon la question que l’on cherche à résoudre.
 
-La première version cartographie les domaines et sous-domaines. Chaque fiche présente une question expérimentale, des fonctions connexes et un rappel ciblé dans [Science Explorer](https://smichea.github.io/science-explorer/). Les leçons, activités et quiz de neurosciences viendront enrichir ces fiches.
+Le programme couvre les 84 sous-domaines de la carte. Chaque leçon comprend une explication, une activité numérique sur données simulées, sa correction, un quiz d’interprétation et un rappel ciblé dans [Science Explorer](https://smichea.github.io/science-explorer/).
+
+## Programme / Curriculum
+
+[Parcours et enquêtes](https://smichea.github.io/brain-explorer/?lang=fr#programme) · [Learning paths and investigations](https://smichea.github.io/brain-explorer/en.html#programme)
+
+Six parcours proposent des séquences transversales. Quatre enquêtes replacent l’activité dans son contexte historique et donnent accès à la publication originale. On peut notamment mesurer une interférence de type Stroop, rappeler une série de syllabes ou comparer des assemblages en rotation. Les mesures prises dans ces démonstrations brèves sont propres à la séance. Le profil conserve les résultats des activités numériques et des quiz.
+
+All 84 lessons have a worked practical activity and an interpretation quiz. Six suggested paths and four source-linked investigations connect the topics. A profile remembers the selected route, the last lesson and which activities and quizzes have been passed. Only passing both marks a lesson complete.
 
 ## Anatomie 3D / 3D anatomy
 
@@ -26,9 +34,11 @@ Avec Node.js 20 ou ultérieur, depuis la racine du dépôt, exécuter `npm ci` p
 
 La case **Afficher les sous-domaines** déploie toute la hiérarchie. Sélectionner un domaine ouvre sa fiche. Chaque fiche possède une adresse avec une ancre, par exemple `dist/index.html#attention`.
 
+Pour exécuter les tests de navigation et de progression, installer Chromium avec `npx playwright install chromium`, puis lancer `npm test` (Python 3 sert les fichiers pendant les tests).
+
 ## Faire évoluer la carte
 
-Modifier les familles, les domaines et leurs passerelles dans [le catalogue français](content/atlas.mjs), [sa traduction anglaise](content/atlas.en.mjs) et [les pistes de réponse bilingues](content/recall.mjs), puis lancer `npm run build`. La commande génère à partir du même catalogue les deux cartes Markdown suivies dans Git et les pages interactives dans `dist/`. Conserver les identifiants des domaines pour préserver les liens vers les fiches.
+Modifier les familles, les domaines et leurs passerelles dans [le catalogue français](content/atlas.mjs), [sa traduction anglaise](content/atlas.en.mjs) et [les pistes de réponse bilingues](content/recall.mjs), puis lancer `npm run build`. La commande génère à partir du même catalogue les deux cartes Markdown suivies dans Git et les pages interactives dans `dist/`. Les études de cas bilingues se trouvent dans [content/lessons](content/lessons), les itinéraires et enquêtes dans [content/missions.mjs](content/missions.mjs). Dans chaque fichier de famille, les cas suivent l’ordre des sous-domaines du catalogue. Chaque bloc donne un identifiant stable et une solution numérique, puis l’explication, la consigne, le calcul, l’interprétation justifiée et le distracteur. Le séparateur ` // ` relie les textes français et anglais. Conserver les identifiants pour préserver les sauvegardes et liens existants.
 
 Le découpage pédagogique s’inspire du [Cognitive Atlas](https://cognitiveatlas.org/about) et de la [matrice RDoC du NIMH](https://www.nimh.nih.gov/research/research-funded-by-nimh/rdoc/constructs/rdoc-matrix). L’illustration anatomique de Pearson Scott Foresman est dans le domaine public. [Notice de l’illustration](https://commons.wikimedia.org/wiki/File:Brain_(PSF).jpg)
 
