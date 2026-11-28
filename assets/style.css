@@ -106,3 +106,30 @@ summary { cursor: pointer; }
 .entry details { margin-top: .6rem; }
 .journey ol { padding-left: 1.5rem; max-height: 20rem; overflow: auto; }
 #practice details { margin-block: .7rem; }
+.anatomy { padding-block: 2rem 3rem; border-top: 1px solid var(--rule); }
+.anatomy > p { margin-block: .7rem 1.2rem; max-width: 70rem; }
+.brain-workspace { display: grid; grid-template-columns: minmax(0,2.3fr) minmax(15rem,1fr); border: 1px solid #bdcbbf; border-radius: .6rem; overflow: hidden; }
+.brain-stage { position: relative; min-width: 0; height: 29rem; background: radial-gradient(ellipse at 53% 45%,#33493e,#172722 78%); color: #fff; }
+#brain-canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+#brain-canvas:active { cursor: grabbing; }
+#brain-label, #brain-status { position: absolute; top: 1rem; left: 1rem; right: 1rem; pointer-events: none; }
+#brain-label { right: auto; border-radius: .3rem; padding: .35rem .65rem; background: #12241cec; color: white; }
+.brain-tools { position: absolute; bottom: .8rem; right: .8rem; display: flex; gap: .35rem; }
+.brain-tools button,.visibility button { font: inherit; border-radius: .3rem; border: 1px solid #92a79a; padding: .35rem .65rem; color: inherit; cursor: pointer; }
+.brain-tools button { background: #263d32; }
+.brain-parts { padding: 1rem; display: flex; flex-direction: column; max-height: 29rem; }
+.visibility { display: flex; gap: .5rem; margin: .6rem 0; }
+.visibility button { background: #f3f6f0; }
+.part-list { overflow: auto; }
+.part-row { display: flex; align-items: center; gap: .55rem; min-height: 2.35rem; }
+.part-row input { accent-color: #256450; width: 1.1rem; height: 1.1rem; }
+.part-row a::before { content: ''; display: inline-block; background: var(--part); width: .65rem; height: .65rem; border: 1px solid #0003; border-radius: 50%; margin-right: .45rem; }
+.credits { color: #4a6153; font-size: .86rem; }
+.part-entry { padding: 2rem; }
+.part-entry h2,.part-entry h3 { margin-block: .75rem; }
+.part-entry ol { padding-left: 1.5rem; } .part-entry li + li { margin-top: .7rem; }
+@media (max-width: 760px) {
+ .brain-workspace { grid-template-columns: 1fr; }
+ .brain-stage { height: 21rem; }
+ .brain-parts { max-height: 15rem; }
+}

@@ -6,7 +6,7 @@ let opener;
 
 function showLocation() {
   const entry = document.getElementById(location.hash.slice(1));
-  if (!entry?.classList.contains('entry')) {
+  if (!entry?.matches('.entry, .part-entry')) {
     if (dialog.open) dialog.close();
     return;
   }
@@ -15,8 +15,9 @@ function showLocation() {
   const title = article.querySelector('h2');
   title.id = 'sheet-title';
   sheet.replaceChildren(article);
+  const fromBrain = entry.classList.contains('part-entry');
+  opener = document.querySelector(`${fromBrain ? '.part-row a' : '.node'}[href="#${entry.id}"]`);
   if (!dialog.open) {
-    opener = document.querySelector(`.node[href="#${entry.id}"]`);
     dialog.showModal();
   }
   dialog.scrollTop = 0;
@@ -29,7 +30,7 @@ expand.addEventListener('change', () => {
   for (const list of document.querySelectorAll('.leaves')) list.hidden = !expand.checked;
 });
 function closeEntry() {
-  history.replaceState(null, '', '#carte');
+  history.replaceState(null, '', opener?.closest('.part-row') ? '#cerveau-3d' : '#carte');
   dialog.close();
   opener?.focus();
 }
@@ -46,3 +47,20 @@ dialog.addEventListener('click', event => {
 });
 window.addEventListener('hashchange', showLocation);
 showLocation();
+
+// Load the 3D bundle only when the anatomy workspace approaches the viewport.
+function loadBrain() {
+  const script = document.createElement('script');
+  script.src = './assets/brain.js';
+  script.onerror = () => {
+    document.getElementById('brain-status').textContent = document.documentElement.lang === 'en'
+      ? 'Could not load the model. Open the structures in the list.' : 'Modèle indisponible. Ouvrez les structures dans la liste.';
+  };
+  document.head.append(script);
+}
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(items => {
+    if (items.some(item => item.isIntersecting)) { observer.disconnect(); loadBrain(); }
+  }, { rootMargin: '240px' });
+  observer.observe(document.getElementById('cerveau-3d'));
+} else loadBrain();

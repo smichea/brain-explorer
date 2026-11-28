@@ -1,6 +1,9 @@
 import { cp, mkdir, writeFile } from 'node:fs/promises';
 import { domains as french, families as groups, science, sources } from '../content/atlas.mjs';
 import * as english from '../content/atlas.en.mjs';
+import { build as bundle } from 'esbuild';
+import { anatomyView } from './anatomy-view.mjs';
+import { readings } from '../content/anatomy.mjs';
 import { answers } from '../content/recall.mjs';
 
 const esc = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -9,6 +12,9 @@ const lesson = domain => science + 'lesson/' + domain.bridge[1];
 
 await mkdir('dist', { recursive: true });
 await cp('assets', 'dist/assets', { recursive: true });
+await bundle({ entryPoints: ['viewer/brain.js'], bundle: true, minify: true, format: 'iife',
+  loader: { '.glb': 'binary' }, outfile: 'dist/assets/brain.js', legalComments: 'eof' });
+await cp('node_modules/three/LICENSE', 'dist/assets/THREE-LICENSE.txt');
 await cp('LICENSE', 'dist/LICENSE.txt');
 for (const lang of ['fr', 'en']) await build(lang);
 
@@ -53,7 +59,7 @@ async function build(lang) {
     const family = families.find(f => f.id === d.family);
     return `<article id="${d.id}" class="entry" style="--accent:${family.color}">
       <p class="kicker">${esc(family.title)}</p><h2 tabindex="-1">${esc(d.title)}</h2>
-      <p class="lead">${esc(d.intro)}</p><h3>${sub}</h3><ul class="topics">${d.topics.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <p class="lead">${esc(d.intro)}</p>${readings[d.id] ? `<h3>${esc(readings[d.id][0][Number(en)])}</h3><p>${esc(readings[d.id][1][Number(en)])}</p>` : ''}<h3>${sub}</h3><ul class="topics">${d.topics.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
       <h3>${question}</h3><p class="question">${esc(d.question)}</p>
       <details><summary>${t('Piste de réponse','Suggested reasoning')}</summary><p class="answer">${esc(answers[d.id][Number(en)])}</p></details>
       <div class="bridge"><h3>${bridge}</h3>${link(lesson(d), d.bridge[0])}<p>${esc(d.bridge[2])}</p></div>
@@ -69,7 +75,7 @@ async function build(lang) {
 <script defer src="./assets/navigation.js"></script><script defer src="./assets/storage.js"></script><script defer src="./assets/journey.js"></script></head>
 <body><a class="skip" href="#carte">${t('Accéder à la carte','Skip to map')}</a>
 <header><div class="wrap bar"><a class="brand" href="#accueil"><span class="mark" aria-hidden="true">◎</span> Brain Explorer</a>
-<nav aria-label="${t('Navigation principale','Main navigation')}"><a href="#carte">${t('Carte','Map')}</a><a href="#parcours">${journey}</a><a href="#reperes">${t('Repères','About')}</a><a href="${science}">Science Explorer</a>${languageLink}</nav></div></header>
+<nav aria-label="${t('Navigation principale','Main navigation')}"><a href="#carte">${t('Carte','Map')}</a><a href="#cerveau-3d">${t('Cerveau 3D','3D brain')}</a><a href="#parcours">${journey}</a><a href="#reperes">${t('Repères','About')}</a><a href="${science}">Science Explorer</a>${languageLink}</nav></div></header>
 <main><section class="hero" id="accueil"><div class="wrap cover"><div class="intro">
 <p class="kicker">${t('Atlas de neurosciences cognitives','Cognitive neuroscience atlas')}</p><h1>${t('Les fonctions<br><em>cognitives</em>','Cognitive<br><em>functions</em>')}</h1>
 <p class="deck">${t('Comment passe-t-on d’un signal sensoriel à une décision, à un souvenir ou à un geste&nbsp;?', 'How do we get from a sensory signal to a decision, a memory or a movement?')}</p>
@@ -78,6 +84,7 @@ async function build(lang) {
 <section id="carte" class="wrap map"><div class="mapbar"><div><h2>${t('Carte des domaines','Domain map')}</h2><p>${t('Ouvrez un domaine pour explorer ses fonctions et ses liens.','Open a domain to explore its functions and connections.')}</p></div>
 <label class="switch" hidden><input id="expand" type="checkbox"> ${t('Afficher les sous-domaines','Show subdomains')}</label></div>
 <div class="grid">${families.map(familyCard).join('')}</div></section>
+${anatomyView(en, domains)}
 <section id="fiches" class="wrap">${domains.map(entry).join('')}</section>
 <section id="parcours" class="wrap journey"><h2>${journey}</h2>
 <p>${t('Votre profil conserve les fiches consultées et les révisions dans ce navigateur. Exportez-le pour changer d’appareil.','Your profile keeps your reading history and reviews in this browser. Export it to move to another device.')}</p>
