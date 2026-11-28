@@ -9,5 +9,5 @@ Deux maquettes servent de points de comparaison initiaux. Paris-Saclay détaille
 | Neuroimagerie et électrophysiologie | Propager une covariance dans un contraste BOLD et décomposer la puissance EEG | Acquisition, artefacts, localisation des sources et perturbations |
 | Systèmes dynamiques | Linéariser un circuit récurrent et caractériser une bifurcation en fourche | Synchronisation de populations |
 | Décodage et neuro-ingénierie | Évaluer un décodeur entre personnes et calculer les pôles d’une interface à retour retardé | Simulation intégrée du décodage et du contrôle |
-| Cognition humaine | Étudier attention, mémoire, langage et conscience dans les 84 leçons initiales | Confronter des modèles et tester des dissociations au niveau M2 |
+| Cognition humaine | Tester une interaction groupe × tâche, comparer des géométries représentationnelles et confronter surprise lexicale et réanalyse syntaxique | Intervention, attention et conscience, développement et récupération |
 | Méthodologie et recherche | [Projet sur la pondération des indices](https://smichea.github.io/brain-explorer/?lang=fr#unit-m2-projet-indices) avec CSV, validation entre personnes, correction Python et consignes de soutenance | Analyse de puissance, recherche bibliographique et critique par les pairs |
