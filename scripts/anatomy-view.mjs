@@ -23,8 +23,8 @@ export function anatomyView(en, domains, catalog) {
   }).flat();
   return `<section id="cerveau-3d" class="wrap anatomy">
     <h2>${t('Le cerveau en 3D','The brain in 3D')}</h2>
-    <p>${t('Faites glisser pour tourner. Survolez un point sans bouger pour passer à la structure suivante en profondeur toutes les cinq secondes. Cliquez pour ouvrir ses leçons.',
-    'Drag to rotate. Hover over one point to cycle through structures from front to back every five seconds. Click to open the selected structure’s lessons.')}</p>
+    <p>${t('Faites glisser pour tourner. Survolez un point sans bouger pour passer à la structure suivante en profondeur toutes les cinq secondes. Un clic gauche ouvre sa fiche. Un clic droit la masque.',
+    'Drag to rotate. Hover over one point to cycle through structures from front to back every five seconds. Left-click to open its lessons. Right-click to hide it.')}</p>
     <div class="brain-workspace"><div class="brain-stage"><canvas id="brain-canvas" aria-label="${t('Modèle anatomique interactif','Interactive anatomical model')}"></canvas>
     <output id="brain-label" hidden></output><p id="brain-status" role="status">${t('Chargement du modèle…','Loading model…')}</p>
     <div class="brain-tools"><button id="zoom-in" aria-label="${t('Agrandir','Zoom in')}">+</button><button id="zoom-out" aria-label="${t('Réduire','Zoom out')}">−</button><button id="brain-reset">${t('Vue initiale','Reset view')}</button></div></div>

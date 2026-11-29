@@ -19,6 +19,17 @@ test('stationary picking follows visible depth, wraps and opens the current mesh
   await expect(label).toHaveText(first);
   await page.clock.fastForward(5000);
   const selected = (await label.textContent()).split(' · ').slice(0,-1).join(' · ');
+  const selectedInput = page.getByRole('checkbox', {name:'Show · '+selected,exact:true});
+  await page.mouse.down({button:'right'}); await page.mouse.up({button:'right'});
+  await expect(selectedInput).not.toBeChecked();
+  await expect(page.locator('dialog')).not.toBeVisible();
+  await expect(label).toContainText(first.split(' · ').slice(0,-1).join(' · '));
+  await selectedInput.check();
+  await canvas.scrollIntoViewIfNeeded();
+  const restored = await canvas.boundingBox();
+  await page.mouse.move(restored.x + restored.width * 0.50, restored.y + restored.height * 0.43);
+  await page.clock.fastForward(5000);
+  await expect(label).toContainText(selected);
   await page.mouse.down(); await page.mouse.up();
   await expect(page.locator('#sheet-title')).toHaveText(selected);
   await page.locator('dialog ol a').first().click();

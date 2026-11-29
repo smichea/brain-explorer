@@ -126,19 +126,26 @@ async function start() {
     }
     if (event.pointerType !== 'touch') pick(event.clientX,event.clientY,true);
   });
+  canvas.addEventListener('contextmenu', event => event.preventDefault());
   canvas.addEventListener('pointerdown', event => {
-    if (!event.isPrimary || event.button !== 0) { dragged=true; return; }
-    down = { x:event.clientX, y:event.clientY, mesh:active };
+    if (!event.isPrimary || down || (event.button !== 0 && event.button !== 2)) { dragged=true; return; }
+    down = { x:event.clientX, y:event.clientY, mesh:active, button:event.button };
     dragged=false;
     clearTimeout(timer);
   });
   canvas.addEventListener('pointerup', event => {
     if (!down || !event.isPrimary) return;
-    const target = down.mesh;
+    const { mesh:target, button } = down;
     down=null;
-    if (dragged || event.button !== 0) return;
+    if (dragged || event.button !== button) return;
     if (!target) pick(event.clientX,event.clientY,false);
     const mesh = target || active;
+    if (mesh?.visible && button === 2) {
+      inputs.find(input => input.dataset.mesh === mesh.name).checked = false;
+      visibility();
+      pick(event.clientX,event.clientY,true);
+      return;
+    }
     if (mesh?.visible) location.hash='anatomy-'+mesh.name;
     invalidate();
   });
